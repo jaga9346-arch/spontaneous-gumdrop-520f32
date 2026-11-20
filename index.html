@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jagadeesh V | Graphic Designer &amp; Motion Graphics Artist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0c0e;
+    --bg-soft:#141518;
+    --card:#17181c;
+    --line:rgba(242,239,233,0.08);
+    --ink:#f2efe9;
+    --ink-dim:#9a9a97;
+    --teal:#3fd9c7;
+    --amber:#f5a53f;
+    --grad-cine: linear-gradient(90deg, var(--teal), var(--amber));
+    --display: "Anton", sans-serif;
+    --body: "Inter", sans-serif;
+    --mono: "IBM Plex Mono", monospace;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--body);
+    overflow-x:hidden;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(63,217,199,0.08), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 20%, rgba(245,165,63,0.05), transparent);
+  }
+
+  ::selection{background:var(--teal);color:#08110f;}
+
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+
+  .grain{
+    position:fixed;inset:0;pointer-events:none;z-index:999;
+    opacity:0.035;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .tc-strip{
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    background:var(--bg-soft);
+    padding:14px 0;
+    overflow:hidden;
+    white-space:nowrap;
+  }
+  .tc-strip .track{
+    display:inline-flex;
+    gap:48px;
+    font-family:var(--mono);
+    font-size:13px;
+    letter-spacing:0.08em;
+    color:var(--ink-dim);
+    animation:scrollTC 28s linear infinite;
+  }
+  .tc-strip .track span.dot{color:var(--teal);}
+  @keyframes scrollTC{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+
+  header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(11,12,14,0.85);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:18px 0;
+  }
+  .logo{
+    font-family:var(--display);
+    font-size:22px;
+    letter-spacing:0.03em;
+    display:flex;align-items:center;gap:8px;
+  }
+  .logo .rec{
+    width:8px;height:8px;border-radius:50%;
+    background:#ff5a4e;
+    box-shadow:0 0 8px #ff5a4e;
+    animation:blink 1.6s infinite;
+  }
+  @keyframes blink{0%,100%{opacity:1;}50%{opacity:0.25;}}
+  .navlinks{display:flex;gap:32px;font-size:14px;color:var(--ink-dim);}
+  .navlinks a{transition:color .2s;position:relative;}
+  .navlinks a:hover, .navlinks a:focus-visible{color:var(--ink);}
+  .navlinks a:focus-visible{outline:2px solid var(--teal);outline-offset:4px;}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--ink);width:40px;height:40px;border-radius:6px;font-size:18px;cursor:pointer;}
+
+  .hero{
+    padding:110px 0 90px;
+    position:relative;
+  }
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:13px;
+    letter-spacing:0.12em;
+    color:var(--teal);
+    display:flex;align-items:center;gap:10px;
+    margin-bottom:22px;
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:var(--teal);}
+
+  .hero h1{
+    font-family:var(--display);
+    font-weight:400;
+    font-size:clamp(44px, 8.4vw, 100px);
+    line-height:0.96;
+    letter-spacing:0.01em;
+    text-transform:uppercase;
+  }
+  .hero h1 .line2{
+    -webkit-text-stroke:1.5px var(--ink);
+    color:transparent;
+  }
+
+  .hero-sub{
+    display:flex;
+    gap:60px;
+    margin-top:40px;
+    flex-wrap:wrap;
+    align-items:flex-end;
+  }
+  .hero-desc{
+    max-width:440px;
+    color:var(--ink-dim);
+    font-size:16px;
+    line-height:1.7;
+  }
+  .hero-cta{
+    display:flex;gap:14px;flex-wrap:wrap;
+  }
+  .btn{
+    font-family:var(--body);
+    font-weight:600;
+    font-size:14px;
+    padding:14px 26px;
+    border-radius:100px;
+    cursor:pointer;
+    border:1px solid var(--line);
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    transition:transform .2s, border-color .2s, background .2s;
+  }
+  .btn-fill{background:var(--ink);color:#0b0c0e;border-color:var(--ink);}
+  .btn-fill:hover{transform:translateY(-2px);}
+  .btn-line:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-2px);}
+
+  .reel{
+    margin-top:70px;
+    border:1px solid var(--line);
+    border-radius:14px;
+    background:linear-gradient(160deg, var(--card), #0f1012);
+    padding:18px;
+    position:relative;
+  }
+  .reel-screen{
+    aspect-ratio: 21/9;
+    border-radius:8px;
+    background:#000;
+    display:flex;align-items:center;justify-content:center;
+    position:relative;overflow:hidden;
+    cursor:pointer;
+  }
+  .reel-screen video{
+    width:100%;height:100%;object-fit:cover;
+    display:block;
+  }
+  .reel-screen .playhead{
+    font-family:var(--display);
+    font-size:clamp(24px,4vw,44px);
+    color:rgba(242,239,233,0.9);
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    text-align:center;
+    padding:0 20px;
+  }
+  .reel-tag{
+    position:absolute;top:16px;left:16px;z-index:2;
+    font-family:var(--mono);font-size:11px;color:#fff;
+    background:rgba(0,0,0,0.5);padding:5px 10px;border-radius:100px;
+    letter-spacing:0.05em;
+  }
+  .reel-bar{
+    margin-top:14px;
+    display:flex;align-items:center;gap:14px;
+    font-family:var(--mono);font-size:12px;color:var(--ink-dim);
+  }
+  .reel-progress{
+    flex:1;height:3px;background:var(--line);border-radius:3px;position:relative;overflow:hidden;cursor:pointer;
+  }
+
+  section{padding:110px 0;}
+  .sec-head{margin-bottom:56px;}
+  .sec-num{font-family:var(--mono);font-size:13px;color:var(--teal);letter-spacing:0.1em;margin-bottom:12px;display:block;}
+  .sec-title{font-family:var(--display);font-size:clamp(32px,4.6vw,54px);text-transform:uppercase;line-height:1;}
+  .sec-title span{color:var(--ink-dim);-webkit-text-stroke:0;}
+
+  .about{
+    display:grid;grid-template-columns:0.85fr 1.15fr;gap:70px;align-items:start;
+  }
+  .about-visual{
+    aspect-ratio:4/5;
+    border-radius:14px;
+    border:1px solid var(--line);
+    overflow:hidden;
+    position:relative;
+    background:var(--card);
+  }
+  .about-visual img{
+    width:100%;height:100%;object-fit:cover;object-position:center 18%;
+    display:block;
+  }
+  .about-visual::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, transparent 55%, rgba(11,12,14,0.9));
+  }
+  .about-visual .frame-tag{
+    position:absolute;bottom:16px;left:16px;z-index:2;
+    font-family:var(--mono);font-size:11px;color:var(--ink-dim);
+    border:1px solid var(--line);padding:6px 10px;border-radius:100px;
+    background:rgba(11,12,14,0.6);backdrop-filter:blur(4px);
+  }
+  .about-body p{color:var(--ink-dim);font-size:16px;line-height:1.85;margin-bottom:20px;max-width:580px;}
+  .about-body strong{color:var(--ink);font-weight:600;}
+  .stats{display:flex;gap:44px;margin-top:36px;flex-wrap:wrap;}
+  .stat b{display:block;font-family:var(--display);font-size:34px;color:var(--teal);}
+  .stat span{font-size:13px;color:var(--ink-dim);}
+
+  .lang-list{margin-top:38px;display:flex;flex-direction:column;gap:14px;max-width:340px;}
+  .lang-row{display:grid;grid-template-columns:90px 1fr;align-items:center;gap:16px;}
+  .lang-row span{font-family:var(--mono);font-size:12px;color:var(--ink-dim);letter-spacing:0.06em;}
+  .lang-row .meter{height:4px;background:var(--line);border-radius:4px;position:relative;overflow:hidden;}
+  .lang-row .meter i{position:absolute;left:0;top:0;bottom:0;background:var(--grad-cine);border-radius:4px;}
+
+  /* EXPERIENCE */
+  .exp-item{
+    display:grid;grid-template-columns:200px 1fr;gap:36px;
+    padding:34px 0;border-top:1px solid var(--line);
+  }
+  .exp-item:last-child{border-bottom:1px solid var(--line);}
+  .exp-when{font-family:var(--mono);font-size:13px;color:var(--ink-dim);}
+  .exp-when .badge{
+    display:inline-block;margin-top:10px;font-size:11px;color:var(--teal);
+    border:1px solid rgba(63,217,199,0.3);padding:4px 10px;border-radius:100px;
+  }
+  .exp-role h3{font-family:var(--body);font-weight:700;font-size:20px;margin-bottom:4px;}
+  .exp-role .org{color:var(--amber);font-size:14px;font-weight:600;margin-bottom:14px;}
+  .exp-role ul{padding-left:18px;color:var(--ink-dim);font-size:15px;line-height:1.8;}
+  .exp-role ul li{margin-bottom:4px;}
+  @media (max-width:760px){ .exp-item{grid-template-columns:1fr;gap:10px;} }
+
+  /* EDUCATION */
+  .edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .edu-card{
+    border:1px solid var(--line);border-radius:12px;padding:26px;background:var(--card);
+  }
+  .edu-card .tag{font-family:var(--mono);font-size:11px;color:var(--teal);letter-spacing:0.08em;margin-bottom:14px;display:block;}
+  .edu-card h4{font-size:16px;font-weight:700;line-height:1.4;margin-bottom:10px;}
+  .edu-card p{color:var(--ink-dim);font-size:13px;line-height:1.6;}
+  @media (max-width:860px){ .edu-grid{grid-template-columns:1fr;} }
+
+  /* TOOLKIT */
+  .tools-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-bottom:56px;}
+  .tool{
+    aspect-ratio:1;border-radius:12px;border:1px solid var(--line);background:var(--card);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  }
+  .tool b{font-family:var(--display);font-size:20px;}
+  .tool span{font-size:9px;color:var(--ink-dim);font-family:var(--mono);letter-spacing:0.04em;}
+  @media (max-width:760px){ .tools-grid{grid-template-columns:repeat(4,1fr);} }
+  @media (max-width:460px){ .tools-grid{grid-template-columns:repeat(3,1fr);} }
+
+  .skills-list{border-top:1px solid var(--line);}
+  .skill-row{
+    display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:24px;
+    padding:20px 0;border-bottom:1px solid var(--line);
+  }
+  .skill-row .tc{font-family:var(--mono);font-size:12px;color:var(--ink-dim);}
+  .skill-row h4{font-family:var(--body);font-weight:700;font-size:17px;}
+  .skill-row .meter{width:160px;height:4px;background:var(--line);border-radius:4px;position:relative;overflow:hidden;}
+  .skill-row .meter i{position:absolute;left:0;top:0;bottom:0;background:var(--grad-cine);border-radius:4px;}
+  @media (max-width:640px){.skill-row .meter{width:90px;}}
+
+  /* PORTFOLIO GRID */
+  .grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
+  }
+  .clip{
+    border:1px solid var(--line);
+    border-radius:12px;
+    overflow:hidden;
+    background:var(--card);
+    cursor:pointer;
+    transition:transform .35s, border-color .35s;
+  }
+  .clip:hover{transform:translateY(-6px);border-color:rgba(63,217,199,0.4);}
+  .clip-thumb{
+    aspect-ratio:9/16;
+    position:relative;
+    background:linear-gradient(135deg, var(--c1), var(--c2));
+    display:flex;align-items:flex-end;
+    overflow:hidden;
+  }
+  .clip-thumb::before{
+    content:"";position:absolute;inset:0;
+    background:repeating-linear-gradient(100deg, rgba(0,0,0,0.15) 0 3px, transparent 3px 9px);
+    mix-blend-mode:overlay;
+    pointer-events:none;
+    z-index:2;
+  }
+  .clip-video{
+    position:absolute;inset:0;width:100%;height:100%;
+    object-fit:cover;
+    z-index:1;
+    background:#000;
+  }
+  .clip-tc{
+    position:relative;z-index:3;
+    font-family:var(--mono);font-size:11px;color:#fff;
+    background:rgba(0,0,0,0.5);padding:5px 9px;border-radius:6px;margin:12px;
+    letter-spacing:0.04em;
+  }
+  .clip-play{
+    position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) scale(0.85);
+    width:52px;height:52px;border-radius:50%;
+    background:rgba(255,255,255,0.14);
+    border:1px solid rgba(255,255,255,0.4);
+    display:flex;align-items:center;justify-content:center;
+    opacity:0;transition:opacity .3s, transform .3s;
+    z-index:3;
+    backdrop-filter:blur(2px);
+  }
+  .clip:hover .clip-play, .clip.is-playing .clip-play{opacity:1;transform:translate(-50%,-50%) scale(1);}
+  .clip.is-playing .clip-play{opacity:0;}
+  .clip-play::after{
+    content:"";width:0;height:0;
+    border-left:14px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent;
+    margin-left:4px;
+  }
+  .clip-info{padding:18px 20px 20px;}
+  .clip-info h3{font-family:var(--body);font-weight:700;font-size:16px;margin-bottom:4px;}
+  .clip-info p{font-size:13px;color:var(--ink-dim);}
+
+  .work-footer{
+    margin-top:36px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;
+  }
+  .work-footer p{color:var(--ink-dim);font-size:14px;}
+
+  /* CONTACT */
+  .contact-box{
+    border:1px solid var(--line);
+    border-radius:16px;
+    background:linear-gradient(160deg, var(--card), #0e0f11);
+    padding:56px;
+    display:grid;grid-template-columns:1fr 1fr;gap:50px;
+  }
+  .contact-left h2{font-family:var(--display);font-size:clamp(30px,4vw,44px);text-transform:uppercase;line-height:1.05;margin-bottom:18px;}
+  .contact-left p{color:var(--ink-dim);line-height:1.7;margin-bottom:26px;max-width:360px;}
+  .contact-meta{display:flex;flex-direction:column;gap:10px;font-family:var(--mono);font-size:13px;}
+  .contact-meta a, .contact-meta span{color:var(--ink);border-bottom:1px solid var(--line);width:fit-content;padding-bottom:2px;transition:border-color .2s, color .2s;}
+  .contact-meta a:hover{color:var(--teal);border-color:var(--teal);}
+  .interests{display:flex;gap:20px;margin-top:28px;flex-wrap:wrap;}
+  .interests span{
+    font-family:var(--mono);font-size:11px;color:var(--ink-dim);
+    border:1px solid var(--line);padding:6px 12px;border-radius:100px;
+  }
+
+  form{display:flex;flex-direction:column;gap:16px;}
+  .field{display:flex;flex-direction:column;gap:8px;}
+  .field label{font-size:12px;font-family:var(--mono);color:var(--ink-dim);letter-spacing:0.06em;}
+  .field input, .field textarea{
+    background:var(--bg-soft);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:13px 14px;
+    color:var(--ink);
+    font-family:var(--body);
+    font-size:14px;
+    resize:vertical;
+  }
+  .field input:focus, .field textarea:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:transparent;}
+  form .btn{align-self:flex-start;margin-top:6px;border:none;}
+
+  footer{
+    border-top:1px solid var(--line);
+    padding:30px 0;
+    display:flex;justify-content:space-between;align-items:center;
+    color:var(--ink-dim);font-size:13px;
+    font-family:var(--mono);
+    flex-wrap:wrap;gap:12px;
+  }
+  footer .socials{display:flex;gap:20px;}
+  footer a:hover{color:var(--teal);}
+
+  [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s ease;}
+  [data-reveal].in{opacity:1;transform:translateY(0);}
+
+  @media (max-width:900px){
+    .about{grid-template-columns:1fr;}
+    .grid{grid-template-columns:repeat(2,1fr);}
+    .contact-box{grid-template-columns:1fr;padding:34px;}
+    .navlinks{display:none;}
+    .menu-btn{display:block;}
+  }
+  @media (max-width:560px){
+    .grid{grid-template-columns:repeat(2,1fr);gap:12px;}
+    .wrap{padding:0 20px;}
+    .hero{padding:80px 0 60px;}
+    section{padding:70px 0;}
+    .stats{gap:28px;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important; transition:none !important;}
+    [data-reveal]{opacity:1;transform:none;}
+  }
+
+  /* COSMIC / 3D ENHANCEMENTS */
+  body{position:relative;background:#03050b;isolation:isolate;}
+  body::before{
+    content:"";position:fixed;inset:-20%;z-index:-3;pointer-events:none;
+    background:
+      radial-gradient(circle at 15% 20%,rgba(63,217,199,.11),transparent 22%),
+      radial-gradient(circle at 80% 35%,rgba(120,82,255,.13),transparent 25%),
+      radial-gradient(circle at 55% 85%,rgba(245,165,63,.07),transparent 23%);
+    animation:nebulaDrift 18s ease-in-out infinite alternate;
+    filter:blur(8px);
+  }
+  @keyframes nebulaDrift{from{transform:translate3d(-2%,0,0) scale(1)}to{transform:translate3d(2%,-2%,0) scale(1.06)}}
+  #spaceCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none;}
+  .space-vignette{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 35%,rgba(0,0,0,.48) 100%);}
+  .cursor-glow{position:fixed;left:0;top:0;width:420px;height:420px;border-radius:50%;pointer-events:none;z-index:0;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(63,217,199,.10),transparent 65%);mix-blend-mode:screen;filter:blur(10px);}
+  header{background:rgba(3,5,11,.66);border-bottom-color:rgba(130,180,255,.12);}
+  .tc-strip{background:rgba(7,10,20,.55);backdrop-filter:blur(12px);}
+  .hero{min-height:820px;display:flex;flex-direction:column;justify-content:center;perspective:1200px;overflow:visible;}
+  .hero h1{text-shadow:0 0 50px rgba(63,217,199,.08);}
+  .hero .eyebrow,.hero h1,.hero-sub,.hero .reel{position:relative;z-index:2;}
+  .hero-orbit{position:absolute;right:-40px;top:100px;width:520px;height:520px;transform-style:preserve-3d;pointer-events:none;opacity:.9;filter:drop-shadow(0 0 40px rgba(63,217,199,.12));}
+  .orbit{position:absolute;inset:8%;border:1px solid rgba(63,217,199,.16);border-radius:50%;transform-style:preserve-3d;}
+  .orbit-a{transform:rotateX(68deg) rotateZ(-22deg);animation:orbitSpin 16s linear infinite;}
+  .orbit-b{inset:18%;border-color:rgba(147,111,255,.18);transform:rotateY(66deg) rotateZ(15deg);animation:orbitSpinReverse 11s linear infinite;}
+  @keyframes orbitSpin{to{transform:rotateX(68deg) rotateZ(338deg)}}
+  @keyframes orbitSpinReverse{to{transform:rotateY(66deg) rotateZ(-345deg)}}
+  .planet-core{position:absolute;left:50%;top:50%;width:130px;height:130px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 32% 28%,#d8fff8 0 5%,#3fd9c7 16%,#126b72 42%,#080e1b 72%);box-shadow:0 0 35px rgba(63,217,199,.32),inset -18px -16px 35px rgba(0,0,0,.65);animation:floatCore 4s ease-in-out infinite;}
+  .planet{position:absolute;width:22px;height:22px;border-radius:50%;background:linear-gradient(145deg,#fff,#3fd9c7 35%,#1d3d66);box-shadow:0 0 18px rgba(63,217,199,.7);}
+  .planet-a{left:10%;top:51%;animation:planetFloat 7s ease-in-out infinite;}
+  .planet-b{right:12%;top:25%;width:14px;height:14px;background:linear-gradient(145deg,#fff,#a27bff);box-shadow:0 0 16px rgba(162,123,255,.7);animation:planetFloat 5s ease-in-out infinite reverse;}
+  @keyframes floatCore{50%{transform:translate(-50%,-54%) scale(1.04)}}
+  @keyframes planetFloat{50%{transform:translateY(-18px)}}
+  .reel,.contact-box,.edu-card,.tool,.clip{
+    background:linear-gradient(145deg,rgba(20,26,42,.78),rgba(6,9,17,.72));
+    border-color:rgba(150,180,255,.13);
+    box-shadow:0 20px 60px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.035);
+    transform-style:preserve-3d;
+  }
+  .reel{backdrop-filter:blur(14px);}
+  .reel::before,.contact-box::before,.edu-card::before,.clip::before{
+    content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+    background:linear-gradient(120deg,transparent 35%,rgba(255,255,255,.045) 50%,transparent 65%);
+    transform:translateX(-100%);transition:transform .7s ease;
+  }
+  .reel:hover::before,.contact-box:hover::before,.edu-card:hover::before,.clip:hover::before{transform:translateX(100%);}
+  .clip{position:relative;transition:transform .18s ease,box-shadow .35s,border-color .35s;}
+  .clip:hover{transform:translateY(-10px) rotateX(2deg) rotateY(-2deg);box-shadow:0 25px 70px rgba(0,0,0,.4),0 0 30px rgba(63,217,199,.07);border-color:rgba(63,217,199,.42);}
+  .tool{transition:transform .25s ease,box-shadow .25s;border-radius:16px;}
+  .tool:hover{transform:translateY(-8px) rotateX(8deg) rotateY(-8deg) scale(1.04);box-shadow:0 18px 40px rgba(0,0,0,.35),0 0 24px rgba(63,217,199,.1);}
+  .btn{box-shadow:0 8px 25px rgba(0,0,0,.2);}
+  .btn-fill{box-shadow:0 0 25px rgba(242,239,233,.08);}
+  [data-reveal]{transform:translateY(34px) scale(.985);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);}
+  [data-reveal].in{transform:translateY(0) scale(1);}
+  .sec-title{letter-spacing:.015em;}
+  @media(max-width:900px){.hero-orbit{right:-210px;top:120px;opacity:.42;transform:scale(.75);transform-origin:center;}.hero{min-height:760px;}}
+  @media(max-width:560px){.hero-orbit{right:-250px;top:90px;transform:scale(.62);}.cursor-glow{display:none;}}
+  @media(prefers-reduced-motion:reduce){
+    .hero-orbit,.orbit,.planet,.planet-core,body::before{animation:none!important;}
+  }
+
+
+/* === MOVING COMIC CHARACTER WORLD === */
+.comic-stage{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.hero > .wrap{position:relative;z-index:3}
+.comic-char{position:absolute;width:108px;height:142px;object-fit:cover;object-position:center;border-radius:18px;border:2px solid rgba(255,255,255,.35);box-shadow:0 12px 40px rgba(0,0,0,.5),0 0 30px rgba(139,92,246,.3);opacity:.92;filter:saturate(1.18) contrast(1.05);animation:comicFloat 7s ease-in-out infinite;transform-origin:center}
+.comic-char::after{content:""}
+.comic-char.c1{left:1%;top:18%;animation-delay:-1s;transform:rotate(-8deg)}
+.comic-char.c2{right:1%;top:12%;animation-delay:-3s;transform:rotate(8deg)}
+.comic-char.c3{left:4%;bottom:5%;animation-delay:-5s;transform:rotate(7deg)}
+.comic-char.c4{right:4%;bottom:2%;animation-delay:-2s;transform:rotate(-7deg)}
+.comic-char.c5{left:19%;top:8%;width:82px;height:108px;animation-delay:-4s}
+.comic-char.c6{right:19%;top:4%;width:82px;height:108px;animation-delay:-6s}
+.comic-char.c7{left:23%;bottom:1%;width:74px;height:98px;animation-delay:-1.5s}
+.comic-char.c8{right:23%;bottom:0;width:74px;height:98px;animation-delay:-3.5s}
+@keyframes comicFloat{0%,100%{translate:0 0;rotate:0deg}25%{translate:8px -16px;rotate:2deg}50%{translate:-5px -28px;rotate:-2deg}75%{translate:-10px -10px;rotate:1deg}}
+.comic-burst{position:absolute;width:170px;height:170px;border-radius:50%;background:conic-gradient(from 0deg,rgba(255,79,216,.3),rgba(56,189,248,.08),rgba(253,224,71,.25),rgba(255,79,216,.3));filter:blur(1px);animation:burstSpin 12s linear infinite;opacity:.55}
+.comic-burst.b1{left:10%;top:28%}.comic-burst.b2{right:10%;top:36%;animation-direction:reverse}
+@keyframes burstSpin{to{rotate:360deg}}
+.comic-marquee{margin-top:28px;border:1px solid rgba(255,255,255,.12);border-radius:16px;overflow:hidden;background:rgba(12,7,30,.55);backdrop-filter:blur(10px);position:relative;z-index:4}
+.comic-track{display:flex;width:max-content;animation:comicMarquee 24s linear infinite;padding:12px;gap:12px}
+.comic-mini{width:76px;height:96px;object-fit:cover;border-radius:12px;border:1px solid rgba(255,255,255,.18);transition:transform .25s}
+.comic-mini:hover{transform:translateY(-8px) rotate(3deg) scale(1.06)}
+@keyframes comicMarquee{to{transform:translateX(-50%)}}
+.comic-label{position:absolute;top:10px;left:12px;z-index:5;font:600 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;background:rgba(0,0,0,.55);padding:6px 9px;border-radius:99px;color:#fff}
+@media(max-width:800px){.comic-char{width:72px;height:94px}.comic-char.c5,.comic-char.c6,.comic-char.c7,.comic-char.c8{display:none}.comic-char.c1{left:-18px}.comic-char.c2{right:-18px}.comic-char.c3{left:-15px}.comic-char.c4{right:-15px}.comic-burst{width:100px;height:100px}}
+
+</style>
+<link rel="stylesheet" href="anime-cosmic-theme.css">
+</head>
+<body><div class="anime-orb o1"></div><div class="anime-orb o2"></div>
+<canvas id="spaceCanvas" aria-hidden="true"></canvas>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="space-vignette" aria-hidden="true"></div>
+<div class="grain"></div>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="logo"><span class="rec"></span>JAGADEESH&nbsp;V</div>
+      <div class="navlinks" id="navlinks">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </nav>
+  </div>
+</header>
+
+<div class="tc-strip">
+  <div class="track" id="tcTrack"></div>
+</div>
+
+<main>
+  <section class="hero wrap">
+    <div class="eyebrow">GRAPHIC DESIGNER &amp; MOTION GRAPHICS ARTIST</div>
+    <h1>DESIGN IN<br><span class="line2">MOTION</span></h1>
+    <div class="hero-sub">
+      <p class="hero-desc">
+        I'm Jagadeesh V — skilled in graphic design and motion graphics, with
+        experience creating motion graphics for television, film advertisements,
+        and other electronic media. I work closely with directors and creative
+        teams to see every job through to completion.
+      </p>
+      <div class="hero-cta">
+        <a href="#work" class="btn btn-fill">View Work</a>
+        <a href="#contact" class="btn btn-line">Start a Project</a>
+      </div>
+    </div>
+
+
+    <div class="comic-stage" aria-hidden="true">
+      <div class="comic-burst b1"></div><div class="comic-burst b2"></div>
+      <img class="comic-char c1" src="characters/char-01.jpg" alt="">
+      <img class="comic-char c2" src="characters/char-09.jpg" alt="">
+      <img class="comic-char c3" src="characters/char-18.jpg" alt="">
+      <img class="comic-char c4" src="characters/char-27.jpg" alt="">
+      <img class="comic-char c5" src="characters/char-02.jpg" alt="">
+      <img class="comic-char c6" src="characters/char-15.jpg" alt="">
+      <img class="comic-char c7" src="characters/char-33.jpg" alt="">
+      <img class="comic-char c8" src="characters/char-46.jpg" alt="">
+    </div>
+
+    <div class="reel" id="reel" data-reveal>
+      <div class="reel-screen" id="reelScreen">
+        <video id="reelVideo" src="showreel.mp4" muted loop playsinline preload="metadata"></video>
+        <span class="reel-tag">SHOWREEL</span>
+      </div>
+      <div class="reel-bar">
+        <span id="tcNow">00:00:00:00</span>
+        <div class="reel-progress" id="reelProgress"></div>
+        <span id="tcTotal">00:00:00:00</span>
+      </div>
+    </div>
+  </section>
+
+
+    <div class="comic-marquee wrap" aria-label="Comic character gallery">
+      <span class="comic-label">COMIC SQUAD • MOTION MODE</span>
+      <div class="comic-track">
+<img class="comic-mini" src="characters/char-01.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-02.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-03.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-04.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-05.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-06.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-07.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-08.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-09.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-10.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-11.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-12.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-13.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-14.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-15.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-16.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-17.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-18.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-19.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-20.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-21.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-22.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-23.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-24.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-25.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-01.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-02.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-03.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-04.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-05.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-06.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-07.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-08.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-09.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-10.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-11.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-12.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-13.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-14.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-15.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-16.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-17.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-18.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-19.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-20.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-21.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-22.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-23.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-24.jpg" alt="Comic character"><img class="comic-mini" src="characters/char-25.jpg" alt="Comic character">
+      </div>
+    </div>
+
+  <section id="about" class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="sec-num">01 — ABOUT</span>
+      <h2 class="sec-title">The Person <span>Behind The Frame</span></h2>
+    </div>
+    <div class="about">
+      <div class="about-visual" data-reveal>
+        <img src="portrait.jpg" alt="Portrait of Jagadeesh V">
+        <span class="frame-tag">PORTRAIT / JAGADEESH V</span>
+      </div>
+      <div class="about-body" data-reveal>
+        <p>
+          Skilled in graphic design and motion graphics, with vast experience
+          creating motion graphics for television and film advertisements and
+          other electronic media. <strong>Adept at communicating and
+          collaborating</strong> with directors and other creative
+          professionals to ensure the successful completion of a job.
+        </p>
+        <p>
+          Experienced in technical drawing and character development, with
+          the ability to manipulate visual elements to create the illusion
+          of motion — from a single title card to a full sequence.
+        </p>
+        <div class="stats">
+          <div class="stat"><b>3+</b><span>Years experience</span></div>
+          <div class="stat"><b>2</b><span>Roles held</span></div>
+          <div class="stat"><b>6</b><span>Core software tools</span></div>
+        </div>
+        <div class="lang-list">
+          <div class="lang-row"><span>TAMIL</span><div class="meter"><i style="width:100%"></i></div></div>
+          <div class="lang-row"><span>ENGLISH</span><div class="meter"><i style="width:60%"></i></div></div>
+          <div class="lang-row"><span>KANNADA</span><div class="meter"><i style="width:100%"></i></div></div>
+        </div>
+        <p style="margin-top:22px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.12em;opacity:.8;">INTERESTS — TRAVEL · MUSIC · WRITING · CHESS</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="sec-num">02 — EXPERIENCE</span>
+      <h2 class="sec-title">Work <span>Experience</span></h2>
+    </div>
+    <div data-reveal>
+      <div class="exp-item">
+        <div class="exp-when">Aug 2022 — Jul 2024<br>2 years<span class="badge">Full-time</span></div>
+        <div class="exp-role">
+          <h3>Video Editor</h3>
+          <div class="org">Keerthi History — YouTube Channel</div>
+          <ul>
+            <li>Edited historical and educational YouTube videos</li>
+            <li>Created engaging storytelling videos with smooth transitions and motion graphics</li>
+            <li>Performed color correction, audio enhancement, and subtitle integration</li>
+            <li>Designed YouTube thumbnails and optimized videos for audience retention</li>
+            <li>Worked with Adobe Premiere Pro, After Effects, and Photoshop</li>
+          </ul>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-when">Aug 2024 — Jul 2025<br>1 year<span class="badge">Freelance</span></div>
+        <div class="exp-role">
+          <h3>Freelance Video Editor &amp; Motion Graphics Designer</h3>
+          <div class="org">Independent / Multiple Clients</div>
+          <ul>
+            <li>Produced promotional videos, social media reels, and YouTube content for various clients</li>
+            <li>Created motion graphics, logo animations, posters, and short-form video advertisements</li>
+            <li>Managed multiple client projects while meeting deadlines</li>
+            <li>Delivered high-quality edits tailored to client branding and marketing needs</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="edu-grid" style="margin-top:60px;">
+      <div class="edu-card" data-reveal>
+        <span class="tag">EDUCATION</span>
+        <h4>Higher Certification in Graphic Design &amp; Digital Video Production</h4>
+        <p>Image Creative Education, Salem — 2023</p>
+      </div>
+      <div class="edu-card" data-reveal>
+        <span class="tag">EDUCATION</span>
+        <h4>Bachelor of Business Administration (BBA)</h4>
+        <p>7 Arts College, Salem — 2020 – 2023</p>
+      </div>
+      <div class="edu-card" data-reveal>
+        <span class="tag">EDUCATION</span>
+        <h4>Higher Secondary</h4>
+        <p>Gugai Hr. Sec. School, Salem — 2012 – 2019</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="toolkit" class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="sec-num">03 — TOOLKIT</span>
+      <h2 class="sec-title">Skills <span>&amp; Software</span></h2>
+    </div>
+    <div class="tools-grid" data-reveal>
+      <div class="tool"><b style="color:#9999ff;">Pr</b><span>PREMIERE</span></div>
+      <div class="tool"><b style="color:#b19dff;">Ae</b><span>AFTER FX</span></div>
+      <div class="tool"><b style="color:#7fb7ff;">Ps</b><span>PHOTOSHOP</span></div>
+      <div class="tool"><b style="color:#f5a53f;">Ai</b><span>ILLUSTRATOR</span></div>
+      <div class="tool"><b style="color:#8fa8ff;">Lr</b><span>LIGHTROOM</span></div>
+      <div class="tool"><b style="color:#ff6f7f;">Id</b><span>INDESIGN</span></div>
+    </div>
+    <div class="skills-list" data-reveal>
+      <div class="skill-row"><span class="tc">01</span><h4>Video Editing</h4><div class="meter"><i style="width:95%;"></i></div></div>
+      <div class="skill-row"><span class="tc">02</span><h4>Motion Graphics &amp; 2D Animation</h4><div class="meter"><i style="width:92%;"></i></div></div>
+      <div class="skill-row"><span class="tc">03</span><h4>Branding &amp; Logo Animation</h4><div class="meter"><i style="width:85%;"></i></div></div>
+      <div class="skill-row"><span class="tc">04</span><h4>Poster &amp; Digital Painting</h4><div class="meter"><i style="width:80%;"></i></div></div>
+      <div class="skill-row"><span class="tc">05</span><h4>Matte Painting &amp; Photo Retouching</h4><div class="meter"><i style="width:75%;"></i></div></div>
+      <div class="skill-row"><span class="tc">06</span><h4>Graphic Design</h4><div class="meter"><i style="width:88%;"></i></div></div>
+      <div class="skill-row"><span class="tc">07</span><h4>Marketing &amp; Content Writing</h4><div class="meter"><i style="width:78%;"></i></div></div>
+      <div class="skill-row"><span class="tc">08</span><h4>Content Creation &amp; Personal Branding</h4><div class="meter"><i style="width:80%;"></i></div></div>
+      <div class="skill-row"><span class="tc">09</span><h4>Project Management</h4><div class="meter"><i style="width:75%;"></i></div></div>
+      <div class="skill-row"><span class="tc">10</span><h4>Photography</h4><div class="meter"><i style="width:72%;"></i></div></div>
+    </div>
+  </section>
+
+  <section id="work" class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="sec-num">04 — SELECTED WORK</span>
+      <h2 class="sec-title">Recent <span>Projects</span></h2>
+    </div>
+    <div class="grid">
+      <div class="clip" data-reveal style="--c1:#1e3a3a;--c2:#0e2020;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="tun-tun-aunty.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">SHORT</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>The Real Tun Tun Aunty</h3><p>Keerthi History · Shorts</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#3a2a1e;--c2:#20140e;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="ravan-sita.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">SHORT</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Why Ravan Didn't Harm Sita</h3><p>Keerthi History · Ramayan</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#231e3a;--c2:#100e20;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="mughal-emperors.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">SHORT</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>How Mughal Emperors Died</h3><p>Keerthi History · Mughal</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#1e3a2c;--c2:#0e2016;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="unfamiliar-india.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">SHORT</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>3 Unfamiliar Things Discovered in India</h3><p>Keerthi History · Facts</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#3a1e2f;--c2:#200e18;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="jodhpur-curse.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">SHORT</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>The Jodhpur Curse</h3><p>Keerthi History · History</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#3a341e;--c2:#201c0e;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="black-magic-capital.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">SHORT</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Black Magic Capital of India</h3><p>Keerthi History · History</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#233a1e;--c2:#0e2011;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="reel-07.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Reel Edit 07</h3><p>Motion graphics · Reel</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#1e2c3a;--c2:#0e1620;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="reel-08.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Reel Edit 08</h3><p>Motion graphics · Reel</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#3a1e26;--c2:#200e14;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="reel-09.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Reel Edit 09</h3><p>Motion graphics · Reel</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#3a301e;--c2:#201a0e;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="reel-10.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Reel Edit 10</h3><p>Motion graphics · Reel</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#241e3a;--c2:#120e20;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="reel-11.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Reel Edit 11</h3><p>Motion graphics · Reel</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#1e3a34;--c2:#0e201c;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="reel-12.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Reel Edit 12</h3><p>Motion graphics · Reel</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#3a1e3a;--c2:#200e20;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="reel-13.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Reel Edit 13</h3><p>Motion graphics · Reel</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#3a2b1e;--c2:#20160e;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="reel-14.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Reel Edit 14</h3><p>Motion graphics · Reel</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#3a1e2c;--c2:#200e17;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="restaurant-promo.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Restaurant Promo</h3><p>Client Work · Promo</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#1e3a3a;--c2:#0e2020;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="scholarship.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Scholarship Reel</h3><p>Client Work · Education</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#2c1e3a;--c2:#160e20;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="skin-cream.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Skin Care Cream</h3><p>Client Work · Product</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#3a2a1e;--c2:#20140e;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="dental-problems.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Dental Problems</h3><p>Client Work · Health Reel</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#3a1e2c;--c2:#200e17;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="breast-milk.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Breast Milk Tips</h3><p>Client Work · Health Reel</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#1e3a3a;--c2:#0e2020;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="pcos-awareness.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>PCOS Awareness</h3><p>Client Work · Health Reel</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#2c1e3a;--c2:#160e20;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="gynic-travel.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Travel &amp; Pregnancy Care</h3><p>Client Work · Health Reel</p></div>
+      </div>
+      <div class="clip" data-reveal style="--c1:#3a2a1e;--c2:#20140e;">
+        <div class="clip-thumb">
+          <video class="clip-video" src="foods-pregnancy.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="clip-tc">REEL</span><div class="clip-play"></div>
+        </div>
+        <div class="clip-info"><h3>Foods During Pregnancy</h3><p>Client Work · Health Reel</p></div>
+      </div>
+    </div>
+    <div class="work-footer" data-reveal>
+      <p>More projects and full case studies live on Behance.</p>
+      <a href="https://www.behance.net/nottyjagadeesh" target="_blank" rel="noopener" class="btn btn-line">View Full Portfolio on Behance ↗</a>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap">
+    <div class="contact-box" data-reveal>
+      <div class="contact-left">
+        <h2>Let's Create<br>Something Great</h2>
+        <p>Have a project in mind? Tell me about it and I'll get back to you within a day or two.</p>
+        <div class="contact-meta">
+          <a href="mailto:jaga9346@gmail.com">jaga9346@gmail.com</a>
+          <a href="tel:+919092387626">+91 90923 87626</a>
+          <span>24/54 Moongapadi, North River Street, Gugai, Salem – 6</span>
+          <a href="https://www.behance.net/nottyjagadeesh" target="_blank" rel="noopener">Behance ↗</a>
+          <a href="https://twitter.com/jagajag50084328" target="_blank" rel="noopener">@jagajag50084328 ↗</a>
+        </div>
+        <div class="interests">
+          <span>Travel</span><span>Music</span><span>Writing</span><span>Chess</span>
+        </div>
+      </div>
+      <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="258e4336-6861-47b8-99b9-03701c1339e5">
+        <input type="hidden" name="subject" value="New portfolio enquiry from jagadeesh portfolio">
+        <input type="hidden" name="from_name" value="Portfolio Contact Form">
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Your name">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label for="msg">Project details</label>
+          <textarea id="msg" name="message" rows="4" required placeholder="Tell me a bit about your project"></textarea>
+        </div>
+        <button class="btn btn-fill" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Jagadeesh V. All rights reserved.</span>
+  <div class="socials">
+    <a href="https://www.behance.net/nottyjagadeesh" target="_blank" rel="noopener">Behance</a>
+    <a href="https://twitter.com/jagajag50084328" target="_blank" rel="noopener">Twitter</a>
+    <a href="mailto:jaga9346@gmail.com">Email</a>
+  </div>
+</footer>
+
+<script>
+  const track = document.getElementById('tcTrack');
+  const words = ["GRAPHIC DESIGN","MOTION GRAPHICS","VIDEO EDITING","BRANDING","2D ANIMATION","MATTE PAINTING"];
+  let items = [];
+  for(let r=0;r<2;r++){
+    words.forEach(w=>{
+      items.push(`<span>${w} <span class="dot">●</span></span>`);
+    });
+  }
+  track.innerHTML = items.join("");
+
+  const els = document.querySelectorAll('[data-reveal]');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:0.15});
+  els.forEach(el=>io.observe(el));
+
+  // hero showreel: real timecode + play/pause + scrub
+  (function(){
+    const reel = document.getElementById('reel');
+    const screen = document.getElementById('reelScreen');
+    const video = document.getElementById('reelVideo');
+    const progress = document.getElementById('reelProgress');
+    const tcNow = document.getElementById('tcNow');
+    const tcTotal = document.getElementById('tcTotal');
+    const FPS = 24;
+
+    function fmt(t){
+      if(!isFinite(t) || t < 0) t = 0;
+      const totalFrames = Math.floor(t * FPS);
+      const f = totalFrames % FPS;
+      const totalSec = Math.floor(t);
+      const s = totalSec % 60;
+      const m = Math.floor(totalSec/60) % 60;
+      const h = Math.floor(totalSec/3600);
+      const pad = n => String(n).padStart(2,'0');
+      return `${pad(h)}:${pad(m)}:${pad(s)}:${pad(f)}`;
+    }
+
+    video.addEventListener('loadedmetadata', ()=>{
+      tcTotal.textContent = fmt(video.duration);
+    });
+    video.addEventListener('timeupdate', ()=>{
+      tcNow.textContent = fmt(video.currentTime);
+      if(video.duration){
+        const pct = (video.currentTime/video.duration*100);
+        progress.style.background = `linear-gradient(90deg, var(--teal) ${pct}%, var(--line) ${pct}%)`;
+      }
+    });
+
+    function togglePlay(){
+      if(video.muted){
+        // first real interaction: unmute and keep playing
+        video.muted = false;
+        video.play().catch(()=>{});
+        reel.classList.add('is-playing');
+      } else if(video.paused){
+        video.play().catch(()=>{});
+        reel.classList.add('is-playing');
+      } else {
+        video.pause();
+        reel.classList.remove('is-playing');
+      }
+    }
+    screen.addEventListener('click', togglePlay);
+
+    progress.addEventListener('click', (e)=>{
+      const rect = progress.getBoundingClientRect();
+      const pct = (e.clientX - rect.left) / rect.width;
+      if(video.duration) video.currentTime = pct * video.duration;
+    });
+
+    // autoplay muted on load, loop automatically, pause when scrolled out of view
+    video.muted = true;
+    video.loop = true;
+    video.play().catch(()=>{});
+
+    const reelObserver = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          video.play().catch(()=>{});
+        } else {
+          video.pause();
+        }
+      });
+    }, {threshold:0.25});
+    reelObserver.observe(reel);
+  })();
+
+  // clip video preview + tap-to-play with sound
+  document.querySelectorAll('.clip').forEach(clip=>{
+    const v = clip.querySelector('.clip-video');
+    if(!v) return;
+    let soundOn = false;
+
+    clip.addEventListener('mouseenter', ()=>{
+      if(!soundOn){ v.currentTime = 0; v.play().catch(()=>{}); }
+    });
+    clip.addEventListener('mouseleave', ()=>{
+      if(!soundOn){ v.pause(); }
+    });
+    clip.addEventListener('click', ()=>{
+      if(!soundOn){
+        soundOn = true;
+        v.muted = false;
+        v.controls = true;
+        clip.classList.add('is-playing');
+        v.play().catch(()=>{});
+      } else if(v.paused){
+        v.play();
+      } else {
+        v.pause();
+      }
+    });
+    v.addEventListener('pause', ()=>{
+      if(soundOn) clip.classList.remove('is-playing');
+    });
+    v.addEventListener('play', ()=>{
+      if(soundOn) clip.classList.add('is-playing');
+    });
+  });
+
+  const menuBtn = document.getElementById('menuBtn');
+  const navlinks = document.getElementById('navlinks');
+  menuBtn.addEventListener('click', ()=>{
+    const open = navlinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open);
+    navlinks.style.cssText = open ? 'display:flex;flex-direction:column;gap:16px;position:absolute;top:64px;right:32px;background:#141518;border:1px solid rgba(242,239,233,0.08);padding:20px 26px;border-radius:10px;' : '';
+  });
+
+  // Cosmic starfield + shooting stars
+  (function(){
+    const c=document.getElementById('spaceCanvas'),ctx=c.getContext('2d');
+    let w,h,dpr,stars=[],shooters=[];
+    function resize(){
+      dpr=Math.min(devicePixelRatio||1,2); w=innerWidth; h=innerHeight;
+      c.width=w*dpr;c.height=h*dpr;c.style.width=w+'px';c.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);
+      stars=Array.from({length:Math.min(260,Math.floor(w*h/6500))},()=>({x:Math.random()*w,y:Math.random()*h,z:Math.random(),r:Math.random()*1.5+.25,a:Math.random()*.7+.15,s:Math.random()*.18+.02}));
+    }
+    function frame(t){
+      ctx.clearRect(0,0,w,h);
+      for(const s of stars){s.y+=s.s;if(s.y>h)s.y=0;ctx.globalAlpha=s.a*(.55+.45*Math.sin(t*.001+s.x));ctx.beginPath();ctx.arc(s.x,s.y,s.r*(.6+s.z),0,Math.PI*2);ctx.fillStyle='#fff';ctx.fill();}
+      if(Math.random()<.012) shooters.push({x:Math.random()*w*.8,y:Math.random()*h*.45,v:9,life:0,max:38});
+      shooters=shooters.filter(q=>q.life<q.max);
+      for(const q of shooters){q.x+=q.v;q.y+=q.v*.42;q.life++;ctx.globalAlpha=1-q.life/q.max;ctx.strokeStyle='rgba(180,230,255,.75)';ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(q.x,q.y);ctx.lineTo(q.x-55,q.y-23);ctx.stroke();}
+      requestAnimationFrame(frame);
+    }
+    addEventListener('resize',resize,{passive:true});resize();requestAnimationFrame(frame);
+  })();
+
+  // Subtle cursor light
+  (function(){
+    const g=document.querySelector('.cursor-glow'); if(!g) return;
+    let x=innerWidth/2,y=innerHeight/2,tx=x,ty=y;
+    addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY},{passive:true});
+    function move(){x+=(tx-x)*.09;y+=(ty-y)*.09;g.style.left=x+'px';g.style.top=y+'px';requestAnimationFrame(move)} move();
+  })();
+
+  // Pointer tilt for cards
+  document.querySelectorAll('.clip,.edu-card,.tool,.contact-box,.reel').forEach(card=>{
+    card.addEventListener('pointermove',e=>{
+      if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const r=card.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+      card.style.transform=`perspective(900px) rotateX(${(-py*5).toFixed(2)}deg) rotateY(${(px*5).toFixed(2)}deg) translateY(-4px)`;
+    });
+    card.addEventListener('pointerleave',()=>{card.style.transform='';});
+  });
+
+</script>
+
+<div id="animeMascot" style="position:fixed;right:24px;bottom:24px;width:110px;height:110px;z-index:9999;pointer-events:none;font-size:88px;filter:drop-shadow(0 0 20px #ff4fd8);animation:float 4s ease-in-out infinite">🌸</div><style>@keyframes float{50%{transform:translateY(-20px) rotate(6deg)}} .trail{position:fixed;font-size:22px;pointer-events:none;animation:trail 1s linear forwards}@keyframes trail{to{opacity:0;transform:translateY(-30px) scale(.4)}}</style><script>const m=document.getElementById("animeMascot");let t=0;function loop(){t+=.02;const x=window.innerWidth-130+Math.sin(t)*30;const y=window.innerHeight-140+Math.cos(t*1.5)*20;m.style.transform=`translate(${x-window.innerWidth+130}px,${y-window.innerHeight+140}px)`;requestAnimationFrame(loop)}loop();setInterval(()=>{const s=document.createElement('div');s.className='trail';s.textContent=['✨','🌸','⭐'][Math.floor(Math.random()*3)];const r=m.getBoundingClientRect();s.style.left=(r.left+40)+'px';s.style.top=(r.top+40)+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),1000)},2200);</script>
+<script>
+(function(){
+  const stage=document.querySelector('.comic-stage');
+  if(!stage) return;
+  const chars=[...stage.querySelectorAll('.comic-char')];
+  let tx=0,ty=0,cx=0,cy=0;
+  window.addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5);ty=(e.clientY/innerHeight-.5)}, {passive:true});
+  function tick(){cx+=(tx-cx)*.04;cy+=(ty-cy)*.04;chars.forEach((el,i)=>{const d=(i%4+1)*5;el.style.marginLeft=(cx*d)+'px';el.style.marginTop=(cy*d)+'px'});requestAnimationFrame(tick)}
+  tick();
+})();
+</script>
+
+<script>
+(function(){
+  var f=document.getElementById('contactForm'); if(!f) return;
+  f.addEventListener('submit',async function(e){
+    e.preventDefault();
+    var b=f.querySelector('button[type=submit]'), t=b.textContent;
+    b.disabled=true; b.textContent='Sending…';
+    try{
+      var r=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});
+      var d=await r.json();
+      if(r.ok && d.success){ f.reset(); alert('Thanks! Your message has been sent.'); }
+      else{ alert('Sorry, something went wrong. Please email me at jaga9346@gmail.com.'); }
+    }catch(err){ alert('Network error. Please email me at jaga9346@gmail.com.'); }
+    b.disabled=false; b.textContent=t;
+  });
+})();
+</script>
+</body>
+</html>

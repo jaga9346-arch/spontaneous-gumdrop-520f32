@@ -1,0 +1,69 @@
+
+/* Anime Cosmic Theme Upgrade */
+:root{
+  --anime-pink:#ff4fd8;
+  --anime-purple:#8b5cf6;
+  --anime-blue:#38bdf8;
+  --anime-cyan:#22d3ee;
+  --anime-yellow:#fde047;
+  --anime-orange:#fb923c;
+  --anime-bg:#07051a;
+  --anime-card:rgba(20,12,48,.62);
+}
+html{scroll-behavior:smooth}
+body{
+  background:
+    radial-gradient(circle at 15% 15%,rgba(255,79,216,.18),transparent 24%),
+    radial-gradient(circle at 85% 25%,rgba(56,189,248,.16),transparent 25%),
+    radial-gradient(circle at 50% 85%,rgba(139,92,246,.18),transparent 30%),
+    var(--anime-bg)!important;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;
+  background-image:
+    radial-gradient(circle,rgba(255,255,255,.9) 0 1px,transparent 1.5px),
+    radial-gradient(circle,rgba(56,189,248,.7) 0 1px,transparent 1.5px);
+  background-size: 150px 150px, 230px 230px;
+  background-position: 10px 20px, 80px 110px;
+  opacity:.24;
+  animation:starsDrift 35s linear infinite;
+}
+@keyframes starsDrift{to{background-position:180px 160px, -120px -80px}}
+::selection{background:var(--anime-pink);color:#fff}
+
+h1,h2,h3,.title,.hero-title{
+  text-shadow:0 0 14px rgba(255,79,216,.45),0 0 34px rgba(56,189,248,.25);
+}
+a,button,.btn{
+  transition:transform .25s ease,filter .25s ease,box-shadow .25s ease!important;
+}
+a:hover,button:hover,.btn:hover{
+  transform:translateY(-3px) scale(1.025);
+  filter:saturate(1.25);
+}
+.card,.project-card,.skill-card,.glass,.project,.panel{
+  background:linear-gradient(145deg,rgba(255,79,216,.09),rgba(56,189,248,.06) 48%,rgba(139,92,246,.12))!important;
+  border:1px solid rgba(255,255,255,.13)!important;
+  box-shadow:0 12px 45px rgba(0,0,0,.28),0 0 25px rgba(139,92,246,.12)!important;
+  backdrop-filter:blur(16px);
+}
+.card:hover,.project-card:hover,.skill-card:hover,.project:hover{
+  box-shadow:0 18px 55px rgba(0,0,0,.35),0 0 34px rgba(255,79,216,.22)!important;
+}
+.anime-badge{
+  display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;
+  background:linear-gradient(90deg,rgba(255,79,216,.18),rgba(56,189,248,.18));
+  border:1px solid rgba(255,255,255,.18);color:#fff;
+  box-shadow:0 0 22px rgba(255,79,216,.14);
+}
+.anime-badge::before{content:"✦";color:var(--anime-yellow);animation:spark 1.5s ease-in-out infinite}
+@keyframes spark{50%{transform:rotate(180deg) scale(1.25);text-shadow:0 0 12px #fde047}}
+.anime-orb{
+  position:fixed;width:260px;height:260px;border-radius:50%;pointer-events:none;z-index:-1;
+  filter:blur(2px);opacity:.22;
+  background:radial-gradient(circle at 35% 35%,#fff, var(--anime-pink) 8%,var(--anime-purple) 42%,transparent 70%);
+  animation:orbFloat 12s ease-in-out infinite;
+}
+.anime-orb.o1{top:8%;left:-90px}.anime-orb.o2{right:-100px;top:55%;animation-delay:-5s;background:radial-gradient(circle,#fff,var(--anime-cyan) 9%,var(--anime-blue) 45%,transparent 70%)}
+@keyframes orbFloat{50%{transform:translate(40px,35px) scale(1.15)}}
