@@ -309,7 +309,7 @@ footer a:hover{color:var(--r2)}
 <div class="cc glass rv">
 <a class="m" href="mailto:jaga9346@gmail.com"><small>Email</small><b>jaga9346@gmail.com</b></a>
 <a class="m" href="tel:+919092387626"><small>Phone</small><b>+91 90923 87626</b></a>
-<div class="cs"><span>24/54 Moongapadi, North River Street, Gugai, Salem – 6</span><a href="https://www.behance.net/nottyjagadeesh" target="_blank" rel="noopener">Behance ↗</a><a href="https://twitter.com/jagajag50084328" target="_blank" rel="noopener">@jagajag50084328 ↗</a></div>
+<div class="cs"><a href="https://www.instagram.com/jagadeesh_viswanthan__/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.behance.net/nottyjagadeesh" target="_blank" rel="noopener">Behance ↗</a><a href="https://twitter.com/jagajag50084328" target="_blank" rel="noopener">@jagajag50084328 ↗</a></div>
 </div>
 <form id="cf" class="glass rv" action="https://api.web3forms.com/submit" method="POST">
 <input type="hidden" name="access_key" value="258e4336-6861-47b8-99b9-03701c1339e5">
@@ -326,7 +326,7 @@ footer a:hover{color:var(--r2)}
 <footer><div>
 <a href="#hero" class="logo"><b>J</b>AGADEESH V.</a>
 <span>© 2026 Jagadeesh V. All rights reserved.</span>
-<nav><a href="https://www.behance.net/nottyjagadeesh" target="_blank" rel="noopener">Behance</a><a href="https://twitter.com/jagajag50084328" target="_blank" rel="noopener">Twitter</a><a href="mailto:jaga9346@gmail.com">Email</a></nav>
+<nav><a href="https://www.behance.net/nottyjagadeesh" target="_blank" rel="noopener">Behance</a><a href="https://www.instagram.com/jagadeesh_viswanthan__/" target="_blank" rel="noopener">Instagram</a><a href="https://twitter.com/jagajag50084328" target="_blank" rel="noopener">Twitter</a><a href="mailto:jaga9346@gmail.com">Email</a></nav>
 </div></footer>
 
 <div id="md" role="dialog" aria-modal="true"><button class="glass" id="mx" aria-label="Close">✕</button><video id="mv" controls playsinline></video></div>
@@ -429,7 +429,7 @@ const tex=new T.TextureLoader().load("hero-portrait.jpg");const mat=new T.MeshSt
 const sd=[];for(let i=0;i<4;i++)for(let j=0;j<5;j++)sd.push([(i+.15+Math.random()*.7)/4,(j+.15+Math.random()*.7)/5]);
 const cells=sd.map((s,k)=>{let q=[[0,0],[1,0],[1,1],[0,1]];sd.forEach((o,m)=>{if(m===k)return;const mx=(s[0]+o[0])/2,my=(s[1]+o[1])/2,nx=o[0]-s[0],ny=o[1]-s[1],out=[];q.forEach((a,i)=>{const b=q[(i+1)%q.length],da=(a[0]-mx)*nx+(a[1]-my)*ny,db=(b[0]-mx)*nx+(b[1]-my)*ny;if(da<=0)out.push(a);if(da*db<0){const t=da/(da-db);out.push([a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t])}});q=out});return q});
 let sh=[],H=5,Wd=4;const build=()=>{sh.forEach(s=>{G.remove(s.m);s.m.geometry.dispose()});sh=[];cells.forEach((q,k)=>{const cx=q.reduce((a,p)=>a+p[0],0)/q.length,cy=q.reduce((a,p)=>a+p[1],0)/q.length,pts=q.map(p=>new T.Vector2(((cx+(p[0]-cx)*.97)-.5)*Wd,((cy+(p[1]-cy)*.97)-.5)*H)),sp=new T.Shape(pts),dp=.06,geo=new T.ExtrudeGeometry(sp,{depth:dp,bevelEnabled:true,bevelThickness:.02,bevelSize:.015,bevelSegments:2});const ps=geo.attributes.position,uv=geo.attributes.uv;for(let i=0;i<ps.count;i++)uv.setXY(i,ps.getX(i)/Wd+.5,ps.getY(i)/H+.5);const m=new T.Mesh(geo,mat);m.add(new T.LineSegments(new T.EdgesGeometry(geo,25),ed));G.add(m);const c=new T.Vector3((cx-.5)*Wd,(cy-.5)*H,0);sh.push({m,dir:new T.Vector3(c.x,c.y,.4+k%3*.25).normalize(),sp:new T.Vector3((Math.random()-.5)*1.6,(Math.random()-.5)*1.6,(Math.random()-.5)*.8),ph:k*1.37})})};
-const size=()=>{const w=hs.clientWidth,hh=hs.clientHeight;r.setSize(w,hh,false);cam.aspect=w/hh;cam.updateProjectionMatrix();const vh=2*10*Math.tan(17.5*Math.PI/180),vw=vh*cam.aspect;H=vh*(w<860?.5:.78);Wd=H*.8;G.position.set(w<860?0:vw*.2,w<860?vh*.18:-vh*.02,0);build()};size();addEventListener("resize",size);
+const size=()=>{const w=hs.clientWidth,hh=hs.clientHeight;r.setSize(w,hh,false);cam.aspect=w/hh;cam.updateProjectionMatrix();const vh=2*10*Math.tan(17.5*Math.PI/180),vw=vh*cam.aspect;const AR=1200/554;Wd=Math.min(vw*.96,vh*.9*AR);H=Wd/AR;G.position.set(0,w<860?vh*.18:0,0);build()};size();addEventListener("resize",size);
 let mx=0,my=0,rx=0,ry=0,hv=0,sg=0,pt=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth*2-1;my=-(e.clientY/innerHeight*2-1);hv=1},{passive:true});
 (function f(t){requestAnimationFrame(f);if(scrollY>innerHeight*1.2)return;const dt=Math.min((t-pt)/1000,.05);pt=t;const e=k=>1-Math.exp(-k*dt);rx+=((lite?0:-my*.096)-rx)*e(5);ry+=((lite?0:mx*.122)-ry)*e(5);const p=Math.min(scrollY/(innerHeight*.8),1);sg+=(p-sg)*e(8);const h=sg*sg*(3-2*sg);G.rotation.set(rx,ry,0);PL.intensity+=((hv?1.2:0)-PL.intensity)*e(6);
 sh.forEach(s=>{const l=h*Math.max(Wd,H)*.9;s.m.position.set(s.dir.x*l,s.dir.y*l,(lite?0:Math.sin(t/1250+s.ph)*.03)+s.dir.z*l*.6);s.m.rotation.set(s.sp.x*h,s.sp.y*h,s.sp.z*h)});r.render(sc,cam)})(0)})();
