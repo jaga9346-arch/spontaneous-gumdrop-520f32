@@ -1,150 +1,472 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Jagadeesh V is a graphic designer, motion graphics artist and video editor based in Salem, India. Explore his showreel and selected work.">
-<title>Jagadeesh V — Design in Motion</title>
+<title>Jagadeesh V | Graphic Designer &amp; Motion Graphics Artist</title>
+<meta name="theme-color" content="#07070a">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Portfolio of Jagadeesh V, a graphic designer and motion graphics artist: video editing, motion graphics, logo animation and social reels.">
+<link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="site.js" defer></script>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@300,400,500,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@700;800;900&display=swap">
+<style>
+:root{--r:#a31515;--r2:#ff2a3b;--bg:#07070a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:#f3f4f6;font:400 16px/1.55 "General Sans",system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--r);color:#fff}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3,.u{font-family:Geist,"General Sans",sans-serif;text-transform:uppercase;font-weight:900;letter-spacing:-.02em}
+.chip{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:99px}
+.red{background:linear-gradient(145deg,rgba(255,51,75,.55),rgba(163,21,21,.5));border:1px solid rgba(255,130,148,.4);box-shadow:0 0 24px rgba(255,42,59,.3);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 30px;border-radius:99px;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;border:0;font-family:inherit;color:#e5e7eb;transition:transform .3s,color .3s}
+.btn:hover{transform:translateY(-2px);color:#fff}
+:focus-visible{outline:2px solid var(--r2);outline-offset:3px}
+nav{position:fixed;top:0;left:0;width:100%;z-index:50;padding:12px 16px 0}
+.nb{max-width:1280px;margin:auto;border-radius:18px;padding:10px 28px;display:flex;align-items:center;justify-content:space-between;background:rgba(17,17,19,.8)}
+.logo{font:900 24px Geist,sans-serif;text-transform:uppercase;letter-spacing:-.02em}
+.logo b{color:#dc2626;text-shadow:0 0 12px rgba(220,38,38,.9)}
+.nl{display:flex;gap:32px}
+.nl a{position:relative;font-size:13px;font-weight:700;color:#9ca3af;text-transform:uppercase;letter-spacing:.15em;transition:color .3s}
+.nl a:after{content:"";position:absolute;left:0;bottom:-8px;width:0;height:2px;background:#dc2626;box-shadow:0 0 8px rgba(220,38,38,.8);transition:width .3s}
+.nl a:hover{color:#fff}.nl a:hover:after{width:100%}
+.nb .btn{padding:9px 20px;font-size:12px}
+.mb{display:none;background:none;border:1px solid rgba(255,255,255,.15);color:#fff;width:40px;height:40px;border-radius:10px;font-size:18px;cursor:pointer}
+main{position:relative;z-index:1}
+section{padding:110px 5vw;border-top:1px solid rgba(255,255,255,.05)}
+.in{max-width:1200px;margin:auto}
+.hd{text-align:center;margin-bottom:56px}
+.hd small{display:block;color:var(--r);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:13px;margin-bottom:8px}
+.hd h2{font-size:clamp(38px,7vw,78px);line-height:.95}
+.hd b{display:block;width:80px;height:6px;border-radius:9px;background:var(--r);margin:14px auto 0}
+.rv{opacity:0;filter:blur(12px);transform:translateY(20px);transition:opacity .8s,filter .8s,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.on{opacity:1;filter:none;transform:none}
+#hero{border:0;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:130px;padding-bottom:60px}
+.hc{padding-left:3%;max-width:900px;display:flex;flex-direction:column;gap:14px}
+.ey{color:var(--r2);font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:.25em}
+h1{font-size:clamp(46px,11vw,150px);line-height:.88;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.5)}
+.sub{display:flex;gap:12px;flex-wrap:wrap;font:800 clamp(14px,2vw,20px) Geist,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.sub i{color:var(--r2);font-style:normal}
+.tg{color:#d1d5db;font-size:clamp(14px,1.6vw,18px);max-width:560px}
+.bt{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px}
+.reel{margin-top:64px;border-radius:24px;padding:16px}
+.rs{aspect-ratio:21/9;border-radius:14px;background:#000;position:relative;overflow:hidden;cursor:pointer}
+.rs video{width:100%;height:100%;object-fit:cover;display:block}
+.rt{position:absolute;top:14px;left:14px;font-size:11px;font-weight:700;letter-spacing:.15em;padding:5px 12px;background:rgba(0,0,0,.55);border-radius:99px}
+.rb{margin-top:12px;display:flex;align-items:center;gap:14px;font-size:12px;color:#9ca3af;font-variant-numeric:tabular-nums;letter-spacing:.06em}
+.rp{flex:1;height:4px;border-radius:9px;background:rgba(255,255,255,.12);cursor:pointer}
+.stat{border-radius:24px;overflow:hidden;max-width:1200px;margin:auto}
+.stat dl{display:grid;grid-template-columns:repeat(3,1fr)}
+.stat div{padding:clamp(24px,5vw,64px) clamp(12px,3vw,40px);display:flex;flex-direction:column-reverse;gap:14px}
+.stat div+div{border-left:1px solid rgba(255,255,255,.2)}
+.stat dt{font-size:clamp(10px,1.3vw,16px);font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:#d1d5db}
+.stat dd{font:900 clamp(34px,6vw,76px)/1 Geist,sans-serif}
+.stat dd:after{content:"";display:block;width:48px;height:4px;border-radius:9px;background:var(--r);margin-top:14px}
+.mq{overflow:hidden;padding:26px 0;border-top:1px solid rgba(255,255,255,.05);position:relative;z-index:1;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mt{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
+.mt img{width:78px;height:78px;border-radius:18px;object-fit:cover;border:1px solid rgba(255,255,255,.12);filter:grayscale(.7);transition:filter .3s}
+.mt img:hover{filter:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+.fl{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:36px}
+.fl button{padding:9px 22px;font:700 12px "General Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#d1d5db;cursor:pointer}
+.fl button.on{background:linear-gradient(145deg,rgba(255,51,75,.55),rgba(163,21,21,.5));border-color:rgba(255,130,148,.4);color:#fff}
+.gd{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.cl{border-radius:24px;overflow:hidden;cursor:pointer;display:block}
+.cl.hide{display:none}
+.ct{aspect-ratio:9/16;background:#000;position:relative}
+.ct video{width:100%;height:100%;object-fit:cover;display:block}
+.ct span{position:absolute;top:12px;left:12px;font-size:10px;font-weight:700;letter-spacing:.15em;padding:4px 10px;background:rgba(0,0,0,.6);border-radius:99px}
+.ci{padding:14px 18px 18px}
+.ci h3{font-size:15px;line-height:1.2;letter-spacing:0;transition:color .3s}
+.cl:hover h3{color:#ff334b}
+.ci p{font-size:12px;color:#9ca3af;margin-top:4px}
+.ab{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center}
+.ap{border-radius:24px;padding:clamp(22px,4vw,48px);display:flex;flex-direction:column;gap:22px;position:relative}
+.ap p{color:#d1d5db;font-size:clamp(16px,1.7vw,21px);line-height:1.6;font-weight:500}
+.ap p b{color:#fff}
+.ap h3{font:700 13px "General Sans",sans-serif;letter-spacing:.12em;color:#6b7280;margin-bottom:12px}
+.lg{display:grid;gap:10px}
+.lr{display:grid;grid-template-columns:90px 1fr;align-items:center;gap:14px;font-size:13px;font-weight:700;letter-spacing:.12em;color:#9ca3af}
+.mt2{height:6px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}
+.mt2 i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--r),var(--r2));width:0;transition:width 1.2s .3s}
+.pl{display:flex;flex-wrap:wrap;gap:10px}
+.pl span{padding:8px 18px;font-weight:700;font-size:15px;color:#e5e7eb}
+.fw{display:flex;justify-content:center}
+.fi{aspect-ratio:4/5;border-radius:14px;overflow:hidden;position:relative}
+.fi img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .7s;display:block}
+.fi:hover img{filter:none}
+.fi:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.85),transparent 45%)}
+.fi .lb{position:absolute;bottom:14px;left:0;right:0;text-align:center;z-index:2}
+.fi b{display:block;font:900 20px Geist,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.fi em{font-style:normal;color:#f87171;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.ex{display:flex;flex-direction:column;gap:16px;max-width:1000px;margin:auto}
+.er{border-radius:24px;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:48px 1fr auto;gap:20px;align-items:start}
+.er>span{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:14px}
+.er h3{font-size:clamp(17px,2.2vw,24px);letter-spacing:-.01em}
+.er .o{color:#ff334b;font-weight:600;font-size:14px;margin:4px 0 12px}
+.er li{color:#b6bac2;font-size:14.5px;padding-left:16px;position:relative;margin-top:5px}
+.er li:before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--r)}
+.er .w{text-align:right;font-size:13px;color:#9ca3af;font-weight:600;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.w i{font-style:normal;padding:3px 12px;font-size:10px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.eg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1000px;margin:32px auto 0}
+.eg div{border-radius:24px;padding:24px}
+.eg small{color:var(--r2);font-weight:700;font-size:11px;letter-spacing:.2em}
+.eg h4{font:800 16px/1.3 Geist,sans-serif;margin:8px 0 6px}
+.eg p{color:#9ca3af;font-size:13px}
+.sk{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(10px,2vw,24px);max-width:1100px;margin:auto}
+.sk div{border-radius:24px;padding:clamp(14px,2.4vw,30px);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sk h4{font:700 clamp(13px,1.8vw,22px)/1.25 "General Sans",sans-serif;color:#f3f4f6;transition:color .3s}
+.sk div:hover h4{color:#ff334b}
+.sk span{padding:5px 14px;font-weight:900;font-size:clamp(11px,1.3vw,14px);color:#e5e7eb;flex-shrink:0}
+.tl{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:72px}
+.tl div{width:150px;height:200px;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px}
+.tl b{width:62px;height:62px;border-radius:9px;display:grid;place-items:center;font:700 28px Geist,sans-serif;letter-spacing:-.04em}
+.tl span{font-size:13px;font-weight:600;color:#9ca3af}
+.cw{max-width:900px;margin:auto;display:grid;gap:24px}
+.cc{display:flex;gap:20px;align-items:center;flex-wrap:wrap;border-radius:24px;padding:22px 28px}
+.cc a.m{display:flex;flex-direction:column;flex:1;min-width:210px}
+.cc small{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#9ca3af}
+.cc b{font-size:clamp(15px,2vw,20px);font-weight:800;overflow-wrap:anywhere}
+.cs{display:flex;gap:18px;flex-wrap:wrap;width:100%;font-size:13px;color:#9ca3af;border-top:1px solid rgba(255,255,255,.08);padding-top:14px}
+.cs a{font-weight:700;color:#d1d5db;text-transform:uppercase;letter-spacing:.1em}.cs a:hover{color:var(--r2)}
+form{border-radius:24px;padding:clamp(22px,4vw,52px);display:flex;flex-direction:column;gap:22px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:#9ca3af}
+input,textarea{width:100%;padding:16px 22px;border-radius:22px;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.12);color:#f3f4f6;font:500 17px "General Sans",sans-serif;transition:border-color .3s,box-shadow .3s;resize:none}
+input:focus,textarea:focus{outline:0;border-color:rgba(255,51,75,.6);box-shadow:0 0 0 3px rgba(163,21,21,.3)}
+::placeholder{color:#6b7280}
+form .btn{align-self:center;padding:18px 44px}
+footer{position:relative;z-index:1;padding:44px 5vw;border-top:1px solid rgba(255,255,255,.06);background:rgba(10,10,12,.8);backdrop-filter:blur(14px)}
+footer>div{max-width:1280px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:#6b7280}
+footer nav{position:static;padding:0;width:auto;display:flex;gap:22px;color:#9ca3af}
+footer a:hover{color:var(--r2)}
+#md{position:fixed;inset:0;z-index:100;background:rgba(3,3,5,.9);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:20px}
+#md.on{display:flex}
+#md video{max-height:88vh;max-width:min(92vw,520px);border-radius:18px;box-shadow:0 0 60px rgba(163,21,21,.4)}
+#md button{position:absolute;top:18px;right:22px;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer;color:#fff}
+@media(max-width:860px){.nl,.nb>.btn{display:none}.mb{display:block}.nl.open{display:flex;position:absolute;top:70px;left:16px;right:16px;flex-direction:column;gap:18px;padding:24px;border-radius:18px;background:rgba(17,17,19,.96);border:1px solid rgba(255,255,255,.1)}.ab{grid-template-columns:1fr}.er{grid-template-columns:44px 1fr}.er .w{grid-column:2;text-align:left;align-items:flex-start;flex-direction:row;flex-wrap:wrap}.eg{grid-template-columns:1fr}.g2{grid-template-columns:1fr}.gd{grid-template-columns:repeat(2,1fr);gap:12px}.rs{aspect-ratio:16/9}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;filter:none;transform:none}}
+
+.glass{position:relative;-webkit-backdrop-filter:blur(28px) saturate(130%);backdrop-filter:blur(28px) saturate(130%);background:linear-gradient(160deg,#ffffff0d 0%,#fff0 38%),#09080ae0;border:1px solid #ffffff17;box-shadow:inset 0 1px #ffffff12,0 10px 30px -14px #000c,0 18px 60px -30px #ff1e3838;transition:border-color .3s,box-shadow .3s,background .3s,transform .3s}
+.glass:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;padding:1px;background:linear-gradient(#ffffff38,#ffffff0d 22%,#fff0 55%,#ffffff0a);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.gh:hover,.btn.glass:hover{transform:translateY(-4px);background:radial-gradient(110% 100% at 50% 115%,#ff243c6b,#c80e2224 50%,#0000 80%),linear-gradient(160deg,#ffffff0d,#fff0 38%),#0b090be6;border-color:#ff465a73;box-shadow:inset 0 1px #ffffff1f,0 14px 32px -14px #000d,0 22px 80px -20px #ff1e3880}
+.red:before{display:none}
+#bg3{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.spark{position:fixed;inset:0;width:100%;height:100%;z-index:70;pointer-events:none}
+#hero .hc{will-change:transform,opacity}
+
+.gl{position:fixed;inset:0;z-index:200;overflow:hidden;color:#f5f5f5;user-select:none;--lr:#ff2a3b;--lc:#00e5ff}
+.gl-v{position:absolute;inset:0;background:#000}
+.gl-c{position:absolute;top:clamp(1rem,3vw,2.5rem);left:clamp(1rem,3vw,2.5rem);display:flex;align-items:flex-start;font:700 clamp(4.5rem,14vw,12rem)/1 Geist,sans-serif;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.gl-d{height:1em;overflow:hidden}.gl-d>span{display:flex;flex-direction:column;will-change:transform}.gl-d>span>span{height:1em;display:block}
+.gl-m{position:absolute;inset:0;display:grid;place-items:center;padding:0 1.5rem}
+.gl-m>p{grid-area:1/1;text-align:center;text-transform:uppercase;letter-spacing:.08em;max-width:60rem;font:500 clamp(1.1rem,3.4vw,2.6rem)/1.25 "General Sans",sans-serif}
+.gl-s{transition:filter .2s linear}.gl-s span{margin:0 .22em;display:inline-block;transition:opacity .26s}
+.gl-f{opacity:0}.f0{clip-path:inset(0 0 80%)}.f1{clip-path:inset(20% 0 60%);--dx:-1}.f2{clip-path:inset(40% 0)}.f3{clip-path:inset(60% 0 20%);--dx:-1}.f4{clip-path:inset(80% 0 0)}
+.gl.go{pointer-events:none}
+.gl.go .gl-s{animation:.12s steps(2,end) forwards lh}
+.gl.go .gl-f{animation:.7s cubic-bezier(.6,0,.4,1) forwards lf}
+.gl.go .f1{animation-delay:40ms}.gl.go .f2{animation-delay:20ms}.gl.go .f3{animation-delay:80ms}
+.gl.go .gl-c{animation:.3s steps(3,end) forwards lh}
+.gl.go .gl-v{animation:1s ease-in forwards lv}
+@keyframes lh{to{opacity:0}}
+@keyframes lf{0%{opacity:1}30%{opacity:1;transform:translateX(calc(var(--dx,1)*24px));text-shadow:3px 0 var(--lr),-3px 0 var(--lc)}to{opacity:0;transform:translateX(calc(var(--dx,1)*120px));filter:blur(6px)}}
+@keyframes lv{0%{opacity:1}20%{opacity:.95;clip-path:polygon(0 0,100% 0,100% 30%,0 30%,0 36%,100% 36%,100% 100%,0 100%)}35%{opacity:.8;box-shadow:inset 6px 0 0 var(--lr),inset -6px 0 0 var(--lc);transform:translate(-12px)}45%{opacity:.9;clip-path:polygon(0 0,100% 0,100% 62%,0 62%,0 70%,100% 70%,100% 100%,0 100%);transform:translate(8px)}to{opacity:0}}
+.grid-blur{isolation:isolate;position:relative}
+.grid-blur:before{content:"";position:absolute;inset:-2.25rem;z-index:-1;pointer-events:none;border-radius:2.5rem;background:#0606081f;-webkit-backdrop-filter:blur(26px) saturate(125%);backdrop-filter:blur(26px) saturate(125%);-webkit-mask-image:linear-gradient(90deg,#0000 0,#000 2.25rem calc(100% - 2.25rem),#0000 100%),linear-gradient(#0000 0,#000 2.25rem calc(100% - 2.25rem),#0000 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#0000 0,#000 2.25rem calc(100% - 2.25rem),#0000 100%),linear-gradient(#0000 0,#000 2.25rem calc(100% - 2.25rem),#0000 100%);mask-composite:intersect}
+#hero{position:relative}
+.hs{position:absolute;left:0;right:0;top:0;height:100svh;pointer-events:none;z-index:0}
+#hero .hc{position:relative;z-index:1}
+@media(max-width:860px){.hs{opacity:.4}}
+.ambient{z-index:0;pointer-events:none;position:fixed;inset:0;overflow:hidden}.ambient>i{will-change:transform;border-radius:9999px;position:absolute}.ambient .o1{background:radial-gradient(circle,#ff123857 0%,#ff123800 68%);width:60vw;height:60vw;animation:28s ease-in-out infinite orb-a;top:-6vh;left:-18vw}.ambient .o3{background:radial-gradient(circle,#e5091442 0%,#e5091400 68%);width:52vw;height:52vw;animation:31s ease-in-out infinite orb-c;bottom:-22vh;left:22vw}@keyframes orb-a{0%,to{transform:translate(0)}50%{transform:translate(14vw,18vh)}}@keyframes orb-c{0%,to{transform:translate(0)}50%{transform:translate(12vw,-16vh)}}.red-halo{z-index:0;pointer-events:none;filter:blur(40px);background:radial-gradient(60% 55%,#ff183833 0%,#e5091414 45%,#0000 75%);border-radius:9999px;position:absolute;inset:-8% -4%}
+.hang-rig{perspective:1200px;display:flex;flex-direction:column;align-items:center;padding-top:6px;position:relative}
+.hang-nail{z-index:3;background:radial-gradient(circle at 35% 30%,#f2f2f4,#6b6b72 45%,#1b1b1f 80%);border-radius:50%;width:14px;height:14px;margin-left:-7px;position:absolute;top:0;left:50%;box-shadow:0 2px 6px #000c,0 0 12px #ff1e3859}
+.hang-swing{transform-origin:50% 0;transform-style:preserve-3d;will-change:transform;cursor:grab;touch-action:pan-y;padding-top:7rem;position:relative}
+@media(min-width:768px){.hang-swing{padding-top:9rem}.hang-strings{height:calc(9rem + 18px)!important}.hang-frame{width:26rem!important}}
+.hang-strings{pointer-events:none;width:100%;height:calc(7rem + 18px);position:absolute;top:0;left:0;overflow:visible}
+.hang-strings line{stroke:#c8c8d28c;stroke-width:1.4px;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 2px #ff283c80)}
+.hang-frame{user-select:none;background:linear-gradient(145deg,#ffffff29,#ffffff05 40%,#00000040),linear-gradient(#2a2226,#120d10);border:1px solid #ff6e7d47;border-radius:18px;width:18rem;max-width:86vw;padding:14px;position:relative;box-shadow:inset 0 1px #ffffff40,inset 0 -2px #0009,inset 0 0 0 4px #00000059,0 2px #0a0709,0 4px #070506,0 6px #050304,0 30px 60px -20px #000000d9,0 0 50px #a3151540}
+.hang-ring{border:2px solid #9a9aa2;border-radius:50%;width:12px;height:12px;position:absolute;top:-6px}
+.hang-ring-l{left:12%;transform:translate(-50%)}.hang-ring-r{right:12%;transform:translate(50%)}
+.hang-glare{pointer-events:none;background:linear-gradient(115deg,#ffffff1f 0%,#fff0 30% 70%,#ff3c5014 100%);position:absolute;inset:0;z-index:1}
+.hang-shadow{z-index:-1;filter:blur(18px);pointer-events:none;background:radial-gradient(closest-side,#000000b3,#0000);height:60%;position:absolute;bottom:-30px;left:10%;right:10%}
+.stat-light,.stat-rim{border-radius:inherit;pointer-events:none;opacity:var(--lo,0);position:absolute;inset:0}
+.stat-light{background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),#ffffff24,transparent 70%),radial-gradient(640px circle at var(--mx,50%) var(--my,50%),#ff334b59,transparent 70%)}
+.stat-rim{background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),#ffaab9f2,#ff334b8c 45%,transparent 75%);padding:1.5px;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.stat dl{position:relative;z-index:1}
+.nb{padding:14px 28px;transition:padding .3s,background .3s}.nb.sc{padding:10px 28px;background:rgba(17,17,19,.82)}
+.vn{position:relative;isolation:isolate;background:#0d0204;border:1px solid #ff465a66;color:#fff;height:60px;min-width:190px;overflow:visible}
+.vn:hover{color:#fff;transform:none}
+.tt{position:fixed;left:0;top:0;z-index:80;opacity:0;pointer-events:none;border-radius:12px;padding:12px 16px;max-width:16rem;transition:opacity .2s}
+.tt small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#f87171;font-weight:700}
+.tt b{display:block;font:900 16px/1.2 Geist,sans-serif;margin-top:2px}.tt em{font-style:normal;font-size:12px;color:#9ca3af}
+#projects.pin{height:420vh;padding:0}
+#projects.pin .in{position:sticky;top:0;height:100vh;max-width:none;overflow:hidden}
+#projects.pin .hd{position:absolute;left:0;right:0;top:96px;margin:0;z-index:5;pointer-events:none}
+#projects.pin .fl{display:none}
+#projects.pin .gd{position:absolute;inset:0;display:block;perspective:var(--pp);perspective-origin:50% 50%}
+#projects.pin .gd:before{display:none}
+#projects.pin .cl{position:absolute;left:50%;top:50%;width:var(--cw);margin:calc(var(--ch)/-2) 0 0 calc(var(--cw)/-2);border-radius:12px;backdrop-filter:none;-webkit-backdrop-filter:none;background:#0b090b;transition:none;will-change:transform,opacity}
+#projects.pin .cl:hover{z-index:5}
+#projects.pin .ci{display:none}
+#projects.pin .ct{transition:transform .3s}#projects.pin .cl:hover .ct{transform:scale(1.1)}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="header">
-<nav class="shell nav" aria-label="Main navigation">
-<a class="brand" href="#top">JAGADEESH<span> V.</span></a>
-<div class="navlinks"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#toolkit">Toolkit</a></div>
-<a class="nav-contact" href="#contact">Contact</a>
-</nav>
-</header>
-<main id="main">
-<section class="hero" id="top" aria-labelledby="hero-title">
-<div class="hero-stage">
-<div class="portrait" aria-hidden="true"></div>
-<video class="hero-film" src="showreel.mp4" muted playsinline loop preload="none" aria-hidden="true"></video>
-<div class="hero-scrim" aria-hidden="true"></div>
-<div class="shell hero-content">
-<p class="meta">Graphic Designer &amp; Motion Graphics Artist</p>
-<h1 id="hero-title">DESIGN IN <em>MOTION.</em></h1>
-<div class="hero-actions">
-<button class="button primary" data-video="showreel.mp4" data-title="Jagadeesh V Showreel">Play showreel <span aria-hidden="true">▶</span></button>
-<a class="button secondary" href="#work">Explore work</a>
+<div class="gl" id="gl" role="progressbar" aria-label="DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND."><div class="gl-v"></div><div class="gl-c" aria-hidden="true"><span class="gl-d"><span id="d1"></span></span><span class="gl-d"><span id="d2"></span></span></div><div class="gl-m"><p class="gl-s" id="gls" aria-hidden="true"></p><p class="gl-f f0" aria-hidden="true">DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND.</p><p class="gl-f f1" aria-hidden="true">DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND.</p><p class="gl-f f2" aria-hidden="true">DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND.</p><p class="gl-f f3" aria-hidden="true">DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND.</p><p class="gl-f f4" aria-hidden="true">DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND.</p></div></div>
+<canvas class="spark" id="sp" aria-hidden="true"></canvas>
+<div class="ambient" aria-hidden="true"><i class="o1"></i><i class="o3"></i></div>
+
+<nav><div class="nb glass">
+<a href="#hero" class="logo"><b>J</b>AGADEESH V.</a>
+<div class="nl" id="nl"><a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+<a href="#contact" class="btn red">Let’s Talk</a>
+<button class="mb glass" id="mb" aria-label="Toggle menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<main>
+<section id="hero">
+<div class="hs" id="hs" aria-hidden="true"></div>
+<div class="hc">
+<span class="ey rv">Graphic Designer • Motion Graphics Artist</span>
+<h1 class="rv" style="--d:.1s">Jagadeesh V</h1>
+<div class="sub rv" style="--d:.2s"><span>Graphic Designer</span><i>/</i><span>Motion Artist</span></div>
+<p class="tg rv" style="--d:.3s">Design in motion. Motion graphics for television, film advertisements and electronic media, built closely with directors and creative teams.</p>
+<div class="bt rv" style="--d:.4s"><a href="#projects" class="btn vn" data-venom>Explore my work</a><a href="#contact" class="btn glass gh">Get in touch</a></div>
 </div>
-<button class="motion-toggle" type="button" hidden>Pause background motion</button>
-</div>
-</div>
+<div class="in" style="width:100%"><div class="reel glass rv" style="--d:.5s">
+<div class="rs" id="rs"><video id="rv" src="showreel.mp4" muted loop playsinline preload="metadata"></video><span class="rt">SHOWREEL</span></div>
+<div class="rb"><span id="tn">00:00:00:00</span><div class="rp" id="rp"></div><span id="tt">00:00:00:00</span></div>
+</div></div>
 </section>
-<section class="shell section" id="work">
-<div class="section-head"><div><p class="meta">Portfolio</p><h2>Selected Work</h2></div><p>Short-form edits, motion graphics and client campaigns.</p></div>
-<div class="filters" role="group" aria-label="Filter projects">
-<button type="button" aria-pressed="true" data-filter="all">All work</button><button type="button" aria-pressed="false" data-filter="history">Keerthi History</button><button type="button" aria-pressed="false" data-filter="motion">Motion graphics</button><button type="button" aria-pressed="false" data-filter="client">Client work</button>
-</div>
-<div class="projects"><article class="project" data-group="history">
-<button class="cover" type="button" data-video="tun-tun-aunty.mp4" data-title="The Real Tun Tun Aunty" aria-label="Play The Real Tun Tun Aunty"><img src="assets/tun-tun-aunty.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Keerthi History · Shorts</p><h3>The Real Tun Tun Aunty</h3></article><article class="project" data-group="history">
-<button class="cover" type="button" data-video="ravan-sita.mp4" data-title="Why Ravan Didn't Harm Sita" aria-label="Play Why Ravan Didn't Harm Sita"><img src="assets/ravan-sita.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Keerthi History · Ramayan</p><h3>Why Ravan Didn't Harm Sita</h3></article><article class="project" data-group="history">
-<button class="cover" type="button" data-video="mughal-emperors.mp4" data-title="How Mughal Emperors Died" aria-label="Play How Mughal Emperors Died"><img src="assets/mughal-emperors.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Keerthi History · Mughal</p><h3>How Mughal Emperors Died</h3></article><article class="project" data-group="history">
-<button class="cover" type="button" data-video="unfamiliar-india.mp4" data-title="3 Unfamiliar Things Discovered in India" aria-label="Play 3 Unfamiliar Things Discovered in India"><img src="assets/unfamiliar-india.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Keerthi History · Facts</p><h3>3 Unfamiliar Things Discovered in India</h3></article><article class="project" data-group="history">
-<button class="cover" type="button" data-video="jodhpur-curse.mp4" data-title="The Jodhpur Curse" aria-label="Play The Jodhpur Curse"><img src="assets/jodhpur-curse.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Keerthi History · History</p><h3>The Jodhpur Curse</h3></article><article class="project" data-group="history">
-<button class="cover" type="button" data-video="black-magic-capital.mp4" data-title="Black Magic Capital of India" aria-label="Play Black Magic Capital of India"><img src="assets/black-magic-capital.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Keerthi History · History</p><h3>Black Magic Capital of India</h3></article><article class="project" data-group="motion">
-<button class="cover" type="button" data-video="reel-07.mp4" data-title="Reel Edit 07" aria-label="Play Reel Edit 07"><img src="assets/reel-07.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Motion graphics · Reel</p><h3>Reel Edit 07</h3></article><article class="project" data-group="motion">
-<button class="cover" type="button" data-video="reel-08.mp4" data-title="Reel Edit 08" aria-label="Play Reel Edit 08"><img src="assets/reel-08.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Motion graphics · Reel</p><h3>Reel Edit 08</h3></article><article class="project" data-group="motion">
-<button class="cover" type="button" data-video="reel-09.mp4" data-title="Reel Edit 09" aria-label="Play Reel Edit 09"><img src="assets/reel-09.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Motion graphics · Reel</p><h3>Reel Edit 09</h3></article><article class="project" data-group="motion">
-<button class="cover" type="button" data-video="reel-10.mp4" data-title="Reel Edit 10" aria-label="Play Reel Edit 10"><img src="assets/reel-10.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Motion graphics · Reel</p><h3>Reel Edit 10</h3></article><article class="project" data-group="motion">
-<button class="cover" type="button" data-video="reel-11.mp4" data-title="Reel Edit 11" aria-label="Play Reel Edit 11"><img src="assets/reel-11.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Motion graphics · Reel</p><h3>Reel Edit 11</h3></article><article class="project" data-group="motion">
-<button class="cover" type="button" data-video="reel-12.mp4" data-title="Reel Edit 12" aria-label="Play Reel Edit 12"><img src="assets/reel-12.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Motion graphics · Reel</p><h3>Reel Edit 12</h3></article><article class="project" data-group="motion">
-<button class="cover" type="button" data-video="reel-13.mp4" data-title="Reel Edit 13" aria-label="Play Reel Edit 13"><img src="assets/reel-13.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Motion graphics · Reel</p><h3>Reel Edit 13</h3></article><article class="project" data-group="motion">
-<button class="cover" type="button" data-video="reel-14.mp4" data-title="Reel Edit 14" aria-label="Play Reel Edit 14"><img src="assets/reel-14.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Motion graphics · Reel</p><h3>Reel Edit 14</h3></article><article class="project" data-group="client">
-<button class="cover" type="button" data-video="restaurant-promo.mp4" data-title="Restaurant Promo" aria-label="Play Restaurant Promo"><img src="assets/restaurant-promo.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Client Work · Promo</p><h3>Restaurant Promo</h3></article><article class="project" data-group="client">
-<button class="cover" type="button" data-video="scholarship.mp4" data-title="Scholarship Reel" aria-label="Play Scholarship Reel"><img src="assets/scholarship.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Client Work · Education</p><h3>Scholarship Reel</h3></article><article class="project" data-group="client">
-<button class="cover" type="button" data-video="skin-cream.mp4" data-title="Skin Care Cream" aria-label="Play Skin Care Cream"><img src="assets/skin-cream.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Client Work · Product</p><h3>Skin Care Cream</h3></article><article class="project" data-group="client">
-<button class="cover" type="button" data-video="dental-problems.mp4" data-title="Dental Problems" aria-label="Play Dental Problems"><img src="assets/dental-problems.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Client Work · Health Reel</p><h3>Dental Problems</h3></article><article class="project" data-group="client">
-<button class="cover" type="button" data-video="breast-milk.mp4" data-title="Breast Milk Tips" aria-label="Play Breast Milk Tips"><img src="assets/breast-milk.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Client Work · Health Reel</p><h3>Breast Milk Tips</h3></article><article class="project" data-group="client">
-<button class="cover" type="button" data-video="pcos-awareness.mp4" data-title="PCOS Awareness" aria-label="Play PCOS Awareness"><img src="assets/pcos-awareness.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Client Work · Health Reel</p><h3>PCOS Awareness</h3></article><article class="project" data-group="client">
-<button class="cover" type="button" data-video="gynic-travel.mp4" data-title="Travel &amp; Pregnancy Care" aria-label="Play Travel &amp; Pregnancy Care"><img src="assets/gynic-travel.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Client Work · Health Reel</p><h3>Travel &amp; Pregnancy Care</h3></article><article class="project" data-group="client">
-<button class="cover" type="button" data-video="foods-pregnancy.mp4" data-title="Foods During Pregnancy" aria-label="Play Foods During Pregnancy"><img src="assets/foods-pregnancy.webp" alt="" loading="lazy" width="640" height="1138"><span class="play" aria-hidden="true">▶</span></button>
-<p class="meta">Client Work · Health Reel</p><h3>Foods During Pregnancy</h3></article></div>
-<a class="button secondary more" href="https://www.behance.net/nottyjagadeesh">View Behance portfolio</a>
-</section>
-<section class="about section" id="about"><div class="shell about-grid">
-<figure class="profile"><img src="portrait.jpg" alt="Portrait of Jagadeesh V" loading="lazy"></figure>
-<div><p class="meta">About</p><h2>Behind the frame</h2><p>Skilled in graphic design and motion graphics, with vast experience
-          creating motion graphics for television and film advertisements and
-          other electronic media. <strong>Adept at communicating and
-          collaborating</strong> with directors and other creative
-          professionals to ensure the successful completion of a job.</p><p>Experienced in technical drawing and character development, with
-          the ability to manipulate visual elements to create the illusion
-          of motion — from a single title card to a full sequence.</p><p class="meta">Salem, India · Tamil, English, Kannada</p></div>
+
+<section style="padding:80px 5vw"><div class="stat glass rv"><div class="stat-light" aria-hidden="true"></div><div class="stat-rim" aria-hidden="true"></div><dl>
+<div><dt>Years Experience</dt><dd><span class="cn" data-v="3">0</span>+</dd></div>
+<div><dt>Roles Held</dt><dd><span class="cn" data-v="2">0</span></dd></div>
+<div><dt>Core Software Tools</dt><dd><span class="cn" data-v="6">0</span></dd></div>
+</dl></div></section>
+
+<div class="mq" aria-label="Character gallery"><div class="mt" id="mt"></div></div>
+
+<section id="projects"><div class="in">
+<div class="hd rv"><small>Featured Works</small><h2>Projects.</h2><b></b></div>
+<div class="fl rv" id="fl"><button class="chip on" data-f="all">All</button><button class="chip" data-f="SHORT">Shorts</button><button class="chip" data-f="REEL">Reels</button></div>
+<div class="gd grid-blur" id="gd"></div>
 </div></section>
-<section class="shell section" id="experience">
-<div class="section-head"><div><p class="meta">Career</p><h2>Experience</h2></div></div>
-<article class="job"><p class="meta">Aug 2022 — Jul 2024</p><div><h3>Video Editor</h3><p class="org">Keerthi History — YouTube Channel</p><ul>
-            <li>Edited historical and educational YouTube videos</li>
-            <li>Created engaging storytelling videos with smooth transitions and motion graphics</li>
-            <li>Performed color correction, audio enhancement, and subtitle integration</li>
-            <li>Designed YouTube thumbnails and optimized videos for audience retention</li>
-            <li>Worked with Adobe Premiere Pro, After Effects, and Photoshop</li>
-          </ul></div></article><article class="job"><p class="meta">Aug 2024 — Jul 2025</p><div><h3>Freelance Video Editor &amp; Motion Graphics Designer</h3><p class="org">Independent / Multiple Clients</p><ul>
-            <li>Produced promotional videos, social media reels, and YouTube content for various clients</li>
-            <li>Created motion graphics, logo animations, posters, and short-form video advertisements</li>
-            <li>Managed multiple client projects while meeting deadlines</li>
-            <li>Delivered high-quality edits tailored to client branding and marketing needs</li>
-          </ul></div></article>
-<h3 class="subhead">Education</h3><div class="education"><div><h4>Higher Certification in Graphic Design &amp; Digital Video Production</h4><p>Image Creative Education, Salem — 2023</p></div><div><h4>Bachelor of Business Administration (BBA)</h4><p>7 Arts College, Salem — 2020 – 2023</p></div><div><h4>Higher Secondary</h4><p>Gugai Hr. Sec. School, Salem — 2012 – 2019</p></div></div>
-</section>
-<section class="toolkit section" id="toolkit"><div class="shell">
-<div class="section-head"><div><h2>Toolkit</h2></div></div>
-<h3 class="subhead">Software</h3><ul class="chips"><li>Premiere Pro</li><li>After Effects</li><li>Photoshop</li><li>Illustrator</li><li>Lightroom</li><li>InDesign</li></ul>
-<h3 class="subhead">Skills</h3><ul class="chips"><li>Video Editing</li><li>Motion Graphics &amp; 2D Animation</li><li>Branding &amp; Logo Animation</li><li>Poster &amp; Digital Painting</li><li>Matte Painting &amp; Photo Retouching</li><li>Graphic Design</li><li>Marketing &amp; Content Writing</li><li>Content Creation &amp; Personal Branding</li><li>Project Management</li><li>Photography</li></ul>
+
+<section id="about"><div class="in ab">
+<div>
+<div class="hd rv" style="text-align:left;margin-bottom:32px"><small>The Person Behind The Frame</small><h2>About Jagadeesh.</h2><b style="margin-left:0"></b></div>
+<div class="red-halo" aria-hidden="true"></div><div class="ap glass rv" style="position:relative">
+<p>Skilled in graphic design and motion graphics, with vast experience creating motion graphics for television and film advertisements and other electronic media. <b>Adept at communicating and collaborating</b> with directors and other creative professionals to ensure the successful completion of a job.</p>
+<p>Experienced in technical drawing and character development, with the ability to manipulate visual elements to create the illusion of motion, from a single title card to a full sequence.</p>
+<div><h3>LANGUAGES</h3><div class="lg">
+<div class="lr">TAMIL<div class="mt2"><i data-w="100%"></i></div></div>
+<div class="lr">ENGLISH<div class="mt2"><i data-w="60%"></i></div></div>
+<div class="lr">KANNADA<div class="mt2"><i data-w="100%"></i></div></div></div></div>
+<div><h3>INTERESTS</h3><div class="pl"><span class="chip">Travel</span><span class="chip">Music</span><span class="chip">Writing</span><span class="chip">Chess</span></div></div>
+</div></div>
+<div class="fw rv"><div class="hang-rig" id="hr"><span class="hang-nail" aria-hidden="true"></span><div class="hang-shadow" id="hsd" aria-hidden="true"></div><div class="hang-swing" id="hsw"><svg class="hang-strings" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="50" y1="0" x2="12" y2="100"/><line x1="50" y1="0" x2="88" y2="100"/></svg><div class="hang-frame"><span class="hang-ring hang-ring-l"></span><span class="hang-ring hang-ring-r"></span><div class="fi"><img src="portrait.jpg" alt="Portrait of Jagadeesh V" draggable="false"><div class="hang-glare"></div><div class="lb"><b>Jagadeesh V</b><em>Motion Graphics Artist</em></div></div></div></div></div></div>
 </div></section>
-<section class="shell section contact" id="contact">
-<div><p class="meta">Contact</p><h2>Let’s create something.</h2><p>Have a project in mind? Tell me what you’re working on.</p>
-<div class="contact-links"><a href="mailto:jaga9346@gmail.com">jaga9346@gmail.com</a><a href="tel:+919092387626">+91 90923 87626</a></div></div>
-<form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" value="258e4336-6861-47b8-99b9-03701c1339e5">
-        <input type="hidden" name="subject" value="New portfolio enquiry from jagadeesh portfolio">
-        <input type="hidden" name="from_name" value="Portfolio Contact Form">
-        <input type="checkbox" name="botcheck" hidden tabindex="-1" autocomplete="off">
-        <div class="field">
-          <label for="name">Name</label>
-          <input id="name" name="name" type="text" required placeholder="Your name">
-        </div>
-        <div class="field">
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" required placeholder="you@example.com">
-        </div>
-        <div class="field">
-          <label for="msg">Project details</label>
-          <textarea id="msg" name="message" rows="4" required placeholder="Tell me a bit about your project"></textarea>
-        </div>
-        <button class="button primary" type="submit">Send Message</button>
-      </form><p id="form-status" role="status" class="form-status"></p>
-</section>
+
+<section id="experience"><div class="in">
+<div class="hd rv"><small>Career So Far</small><h2>Work Experience.</h2><b></b></div>
+<div class="ex grid-blur">
+<div class="er glass gh rv"><span class="chip">01</span><div><h3>Video Editor</h3><div class="o">Keerthi History — YouTube Channel</div><ul>
+<li>Edited historical and educational YouTube videos</li>
+<li>Created engaging storytelling videos with smooth transitions and motion graphics</li>
+<li>Performed color correction, audio enhancement, and subtitle integration</li>
+<li>Designed YouTube thumbnails and optimized videos for audience retention</li>
+<li>Worked with Adobe Premiere Pro, After Effects, and Photoshop</li></ul></div>
+<div class="w">Aug 2022 – Jul 2024<span>2 years</span><i class="red chip">Full-time</i></div></div>
+<div class="er glass gh rv"><span class="chip">02</span><div><h3>Freelance Video Editor &amp; Motion Graphics Designer</h3><div class="o">Independent / Multiple Clients</div><ul>
+<li>Produced promotional videos, social media reels, and YouTube content for various clients</li>
+<li>Created motion graphics, logo animations, posters, and short-form video advertisements</li>
+<li>Managed multiple client projects while meeting deadlines</li>
+<li>Delivered high-quality edits tailored to client branding and marketing needs</li></ul></div>
+<div class="w">Aug 2024 – Jul 2025<span>1 year</span><i class="red chip">Freelance</i></div></div>
+</div>
+<div class="eg grid-blur">
+<div class="glass gh rv"><small>EDUCATION</small><h4>Higher Certification in Graphic Design &amp; Digital Video Production</h4><p>Image Creative Education, Salem — 2023</p></div>
+<div class="glass gh rv" style="--d:.1s"><small>EDUCATION</small><h4>Bachelor of Business Administration (BBA)</h4><p>7 Arts College, Salem — 2020 – 2023</p></div>
+<div class="glass gh rv" style="--d:.2s"><small>EDUCATION</small><h4>Higher Secondary</h4><p>Gugai Hr. Sec. School, Salem — 2012 – 2019</p></div>
+</div></div></section>
+
+<section id="skills"><div class="in">
+<div class="hd rv"><small>Arsenal &amp; Expertise</small><h2>Technical Skills.</h2><b></b></div>
+<div class="sk grid-blur" id="sk"></div>
+<div class="hd rv" style="margin:90px 0 0"><small>Software &amp; Tools</small><h2 style="font-size:clamp(34px,6vw,60px)">My Arsenal.</h2></div>
+<div class="tl grid-blur" id="tl"></div>
+</div></section>
+
+<section id="contact"><div class="in">
+<div class="hd rv"><small>Get In Touch</small><h2>Contact.</h2><b></b></div>
+<div class="cw"><div class="red-halo" aria-hidden="true"></div>
+<div class="cc glass rv">
+<a class="m" href="mailto:jaga9346@gmail.com"><small>Email</small><b>jaga9346@gmail.com</b></a>
+<a class="m" href="tel:+919092387626"><small>Phone</small><b>+91 90923 87626</b></a>
+<div class="cs"><span>24/54 Moongapadi, North River Street, Gugai, Salem – 6</span><a href="https://www.behance.net/nottyjagadeesh" target="_blank" rel="noopener">Behance ↗</a><a href="https://twitter.com/jagajag50084328" target="_blank" rel="noopener">@jagajag50084328 ↗</a></div>
+</div>
+<form id="cf" class="glass rv" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="258e4336-6861-47b8-99b9-03701c1339e5">
+<input type="hidden" name="subject" value="New portfolio enquiry from jagadeesh portfolio">
+<input type="hidden" name="from_name" value="Portfolio Contact Form">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+<div class="g2"><label>Your Name<input name="name" type="text" required placeholder="Your name"></label><label>Your Email<input name="email" type="email" required placeholder="you@example.com"></label></div>
+<label>Project Details<textarea name="message" rows="5" required placeholder="Tell me a bit about your project"></textarea></label>
+<button class="btn vn" type="submit" data-venom>Send Message</button>
+</form>
+</div></div></section>
 </main>
-<footer class="shell footer"><span>© 2026 Jagadeesh V</span><a href="https://www.behance.net/nottyjagadeesh">Behance</a><a href="https://twitter.com/jagajag50084328">X / Twitter</a></footer>
-<dialog id="player" aria-labelledby="player-title"><div class="player-top"><h2 id="player-title"></h2><button type="button" class="close" aria-label="Close video">×</button></div><video controls playsinline preload="metadata"></video><p class="video-status" role="status" hidden>Video could not be loaded.</p></dialog>
+
+<footer><div>
+<a href="#hero" class="logo"><b>J</b>AGADEESH V.</a>
+<span>© 2026 Jagadeesh V. All rights reserved.</span>
+<nav><a href="https://www.behance.net/nottyjagadeesh" target="_blank" rel="noopener">Behance</a><a href="https://twitter.com/jagajag50084328" target="_blank" rel="noopener">Twitter</a><a href="mailto:jaga9346@gmail.com">Email</a></nav>
+</div></footer>
+
+<div id="md" role="dialog" aria-modal="true"><button class="glass" id="mx" aria-label="Close">✕</button><video id="mv" controls playsinline></video></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const clips=[["tun-tun-aunty","The Real Tun Tun Aunty","Keerthi History · Shorts","SHORT"],["ravan-sita","Why Ravan Didn't Harm Sita","Keerthi History · Ramayan","SHORT"],["mughal-emperors","How Mughal Emperors Died","Keerthi History · Mughal","SHORT"],["unfamiliar-india","3 Unfamiliar Things Discovered in India","Keerthi History · Facts","SHORT"],["jodhpur-curse","The Jodhpur Curse","Keerthi History · History","SHORT"],["black-magic-capital","Black Magic Capital of India","Keerthi History · History","SHORT"]];
+for(let i=7;i<=14;i++){const n=String(i).padStart(2,"0");clips.push(["reel-"+n,"Reel Edit "+n,"Motion graphics · Reel","REEL"])}
+clips.push(["restaurant-promo","Restaurant Promo","Client Work · Promo","REEL"],["scholarship","Scholarship Reel","Client Work · Education","REEL"],["skin-cream","Skin Care Cream","Client Work · Product","REEL"],["dental-problems","Dental Problems","Client Work · Health Reel","REEL"],["breast-milk","Breast Milk Tips","Client Work · Health Reel","REEL"],["pcos-awareness","PCOS Awareness","Client Work · Health Reel","REEL"],["gynic-travel","Travel &amp; Pregnancy Care","Client Work · Health Reel","REEL"],["foods-pregnancy","Foods During Pregnancy","Client Work · Health Reel","REEL"]);
+$("#gd").innerHTML=clips.map(c=>`<a class="cl glass gh rv" data-t="${c[3]}" data-s="${c[0]}.mp4" tabindex="0" role="button" aria-label="Play ${c[1]}"><div class="ct"><video src="${c[0]}.mp4" muted loop playsinline preload="metadata"></video><span>${c[3]}</span></div><div class="ci"><h3>${c[1]}</h3><p>${c[2]}</p></div></a>`).join("");
+const ch=Array.from({length:25},(_,i)=>`<img src="characters/char-${String(i+1).padStart(2,"0")}.jpg" alt="" loading="lazy">`).join("");
+$("#mt").innerHTML=ch+ch;
+const sk=[["Video Editing",95],["Motion Graphics & 2D Animation",92],["Branding & Logo Animation",85],["Poster & Digital Painting",80],["Matte Painting & Photo Retouching",75],["Graphic Design",88],["Marketing & Content Writing",78],["Content Creation & Personal Branding",80],["Project Management",75],["Photography",72]];
+$("#sk").innerHTML=sk.map(s=>`<div class="glass gh rv"><h4>${s[0].replace(/&/g,"&amp;")}</h4><span class="chip">${s[1]}%</span></div>`).join("");
+const tl=[["Pr","#9999ff","#00005b","Premiere"],["Ae","#9999ff","#00005b","After Effects"],["Ps","#31a8ff","#001e36","Photoshop"],["Ai","#ff9a00","#330000","Illustrator"],["Lr","#31a8ff","#001e36","Lightroom"],["Id","#ff3366","#49021f","InDesign"]];
+$("#tl").innerHTML=tl.map(t=>`<div class="glass gh rv"><b style="background:${t[1]};color:${t[2]};box-shadow:0 0 0 1px ${t[1]}66,0 0 14px -4px ${t[1]}">${t[0]}</b><span>${t[3]}</span></div>`).join("");
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target);e.target.querySelectorAll(".mt2 i").forEach(i=>i.style.width=i.dataset.w)}}),{threshold:.12});
+$$(".rv").forEach(e=>io.observe(e));
+
+
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const t=+e.target.dataset.v,s=performance.now();(function f(n){const p=Math.min((n-s)/1400,1);e.target.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)}),{threshold:.6});
+$$(".cn").forEach(e=>co.observe(e));
+
+$("#fl").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#fl button").forEach(x=>x.classList.toggle("on",x===b));$$(".cl").forEach(c=>c.classList.toggle("hide",b.dataset.f!=="all"&&c.dataset.t!==b.dataset.f))};
+const md=$("#md"),mv=$("#mv");
+const open=s=>{mv.src=s;md.classList.add("on");mv.play()},close=()=>{md.classList.remove("on");mv.pause();mv.removeAttribute("src")};
+$$(".cl").forEach(c=>{const v=c.querySelector("video");c.onmouseenter=()=>v.play().catch(()=>{});c.onmouseleave=()=>{v.pause();v.currentTime=0};c.onclick=()=>open(c.dataset.s);c.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open(c.dataset.s)}}});
+$("#mx").onclick=close;md.onclick=e=>{if(e.target===md)close()};document.onkeydown=e=>{if(e.key==="Escape")close()};
+
+(()=>{const v=$("#rv"),F=24,pad=n=>String(n).padStart(2,"0");
+const fmt=t=>{if(!isFinite(t)||t<0)t=0;const s=Math.floor(t);return[Math.floor(s/3600),Math.floor(s/60)%60,s%60,Math.floor(t*F)%F].map(pad).join(":")};
+v.onloadedmetadata=()=>$("#tt").textContent=fmt(v.duration);
+v.ontimeupdate=()=>{$("#tn").textContent=fmt(v.currentTime);if(v.duration)$("#rp").style.background=`linear-gradient(90deg,#ff2a3b ${v.currentTime/v.duration*100}%,rgba(255,255,255,.12) 0)`};
+$("#rs").onclick=()=>v.paused?v.play():v.pause();
+$("#rp").onclick=e=>{const r=e.currentTarget.getBoundingClientRect();if(v.duration)v.currentTime=(e.clientX-r.left)/r.width*v.duration};
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.4}).observe(v)})();
+
+$("#mb").onclick=()=>{const o=$("#nl").classList.toggle("open");$("#mb").setAttribute("aria-expanded",o)};
+$$("#nl a").forEach(a=>a.onclick=()=>$("#nl").classList.remove("open"));
+
+$("#cf").addEventListener("submit",async e=>{e.preventDefault();const f=e.target,b=f.querySelector("button"),t=b.textContent;b.disabled=true;b.textContent="Sending…";
+try{const r=await fetch(f.action,{method:"POST",headers:{Accept:"application/json"},body:new FormData(f)}),d=await r.json();
+if(r.ok&&d.success){f.reset();alert("Thanks! Your message has been sent.")}else alert("Sorry, something went wrong. Please email me at jaga9346@gmail.com.")}
+catch(x){alert("Network error. Please email me at jaga9346@gmail.com.")}
+b.disabled=false;b.textContent=t});
+
+/* red particle field (three.js) */
+(()=>{if(!window.THREE||matchMedia("(prefers-reduced-motion:reduce)").matches)return;const T=THREE,r=new T.WebGLRenderer({alpha:true}),el=r.domElement;r.setPixelRatio(Math.min(devicePixelRatio,1.5));r.setSize(innerWidth,innerHeight);el.id="bg3";document.body.prepend(el);
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(60,innerWidth/innerHeight,.1,100),N=1500,D=60,P=new Float32Array(N*3),S=new Float32Array(N),Z=new Float32Array(N);
+for(let i=0;i<N;i++){P.set([(Math.random()-.5)*40,(Math.random()-.5)*24,-Math.random()*D],i*3);S[i]=Math.random();Z[i]=1+Math.random()*3}
+const g=new T.BufferGeometry();g.setAttribute("position",new T.BufferAttribute(P,3));g.setAttribute("aSeed",new T.BufferAttribute(S,1));g.setAttribute("aSize",new T.BufferAttribute(Z,1));
+const m=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{uT:{value:0},uTr:{value:0},uM:{value:new T.Vector2()},uPR:{value:r.getPixelRatio()},uC:{value:0},uA:{value:innerWidth/innerHeight},uK:{value:[0,1,2,3].map(()=>new T.Vector3(0,0,-99))}},
+vertexShader:`attribute float aSeed;attribute float aSize;uniform float uT,uTr,uPR,uC,uA;uniform vec3 uK[4];uniform vec2 uM;varying float vA;void main(){vec3 p=position;p.x+=sin(uT*(.12+aSeed*.2)+aSeed*31.)*(.4+aSeed*.6);p.y+=cos(uT*(.1+aSeed*.18)+aSeed*17.)*(.4+aSeed*.6);float z=mod(p.z+uTr+uT*.25+${D}.,${D}.+6.)-${D}.;p.z=z;float n=clamp((z+${D}.)/(${D}.+6.),0.,1.);p.xy+=uM*n*n*1.6;vec4 mv=modelViewMatrix*vec4(p,1.);vec4 c0=projectionMatrix*mv;vec2 nd=c0.xy/c0.w;for(int i=0;i<4;i++){float ag=uC-uK[i].z;if(ag>0.&&ag<4.){vec2 d=nd-uK[i].xy;d.x*=uA;float di=length(d),re=.15+ag*.55,fa=exp(-di*di/(re*re*.35)),en=ag*exp(-ag*2.2)*6.;vec2 dr=di>.0001?d/di:vec2(0.,1.);dr.x/=uA;mv.xy+=dr*fa*en*.22*-mv.z;}}gl_Position=projectionMatrix*mv;gl_PointSize=aSize*uPR*(60./-mv.z)*(.8+n*n*1.8);float pu=.75+.25*sin(uT*(.6+aSeed)+aSeed*50.);vA=smoothstep(-${D}.,-${D}.+14.,z)*(1.-smoothstep(2.,5.5,z))*pu*(.35+aSeed*.65)*(.55+n*.75)}`,
+fragmentShader:`varying float vA;void main(){float d=length(gl_PointCoord-.5);float a=(exp(-d*d*60.)+exp(-d*d*7.)*.4)*vA;if(a<.003)discard;gl_FragColor=vec4(mix(vec3(.75,.03,.08),vec3(1.,.32,.3),a),a)}`});
+sc.add(new T.Points(g,m));let mx=0,my=0,cx=0,cy=0;
+addEventListener("pointermove",e=>{mx=e.clientX/innerWidth*2-1;my=-(e.clientY/innerHeight*2-1)},{passive:true});
+let ki=0;addEventListener("pointerdown",e=>{if(e.target.closest("a,button,input,textarea,video"))return;m.uniforms.uK.value[ki++%4].set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight*2-1),m.uniforms.uC.value)});
+addEventListener("resize",()=>{m.uniforms.uA.value=innerWidth/innerHeight;r.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()});
+(function f(t){cx+=(mx-cx)*.05;cy+=(my-cy)*.05;m.uniforms.uT.value=m.uniforms.uC.value=t/1000;m.uniforms.uTr.value=scrollY*.012;m.uniforms.uM.value.set(cx,cy);r.render(sc,cam);requestAnimationFrame(f)})(0)})();
+
+/* spark cursor */
+(()=>{const c=$("#sp");if(!c||matchMedia("(prefers-reduced-motion:reduce)").matches||!matchMedia("(pointer:fine)").matches)return;const x=c.getContext("2d"),R=Math.min(devicePixelRatio||1,2);
+const rs=()=>{c.width=innerWidth*R;c.height=innerHeight*R};rs();addEventListener("resize",rs);
+let ps=[],ar=[],tr=[],lx=-999,ly=-999,run=0,pw=0;
+addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const X=e.clientX,Y=e.clientY;if(lx<-99){lx=X;ly=Y}const dx=X-lx,dy=Y-ly,d=Math.hypot(dx,dy);tr.push({x:X,y:Y,t:performance.now()});if(tr.length>14)tr.shift();
+for(let i=0,n=Math.min(8,d/6|0)+(Math.random()<.4);i<n;i++){const k=Math.random(),a=Math.atan2(dy,dx)+Math.PI+(Math.random()-.5)*2.6,v=.05+Math.random()*.25;ps.push({x:lx+dx*k,y:ly+dy*k,vx:Math.cos(a)*v+dx*.02,vy:Math.sin(a)*v+dy*.02,l:250+Math.random()*400,m:0,s:.6+Math.random()*1.6,h:Math.random()<.15});ps[ps.length-1].m=ps[ps.length-1].l}
+if(Math.random()<.15+Math.min(d/60,.4)){const b=d>45,n=4+Math.random()*4|0,L=(10+Math.random()*28)*(b?1.8:1);let a=Math.random()*6.28,q=[X,Y],px=X,py=Y;for(let i=0;i<n;i++){a+=(Math.random()-.5)*1.1;px+=Math.cos(a)*L/n;py+=Math.sin(a)*L/n;q.push(px,py)}ar.push({q,l:b?160:70+Math.random()*80,m:0,w:b?1.6:.6+Math.random()*.8,b});ar[ar.length-1].m=ar[ar.length-1].l}
+pw=Math.min(1,pw+d/120);lx=X;ly=Y;if(!run){run=1;pt=performance.now();requestAnimationFrame(loop)}},{passive:true});
+let pt=0,cxy=[0,0];addEventListener("pointermove",e=>cxy=[e.clientX,e.clientY],{passive:true});
+function loop(n){const dt=Math.min(48,n-pt);pt=n;x.setTransform(R,0,0,R,0,0);x.clearRect(0,0,innerWidth,innerHeight);x.globalCompositeOperation="lighter";let on=0;pw*=.992**dt;
+if(pw>.02){on=1;const g=x.createRadialGradient(cxy[0],cxy[1],0,cxy[0],cxy[1],70);g.addColorStop(0,`rgba(255,0,30,${.14*pw})`);g.addColorStop(1,"rgba(255,0,30,0)");x.fillStyle=g;x.fillRect(cxy[0]-70,cxy[1]-70,140,140)}
+while(tr.length&&n-tr[0].t>220)tr.shift();x.lineCap="round";
+for(let i=1;i<tr.length;i++){on=1;const k=1-(n-tr[i].t)/220;x.beginPath();x.moveTo(tr[i-1].x,tr[i-1].y);x.lineTo(tr[i].x,tr[i].y);x.strokeStyle=`rgba(160,0,18,${k*.6})`;x.lineWidth=3*k;x.stroke();x.strokeStyle=`rgba(255,32,32,${k*.5})`;x.lineWidth=.8*k;x.stroke()}
+ar=ar.filter(a=>(a.l-=dt)>0);for(const a of ar){on=1;const k=a.l/a.m*(Math.random()<.25?.4:1);x.beginPath();x.moveTo(a.q[0],a.q[1]);for(let i=2;i<a.q.length;i+=2)x.lineTo(a.q[i],a.q[i+1]);x.shadowBlur=a.b?14:8;x.shadowColor="rgba(255,0,30,.35)";x.strokeStyle=`rgba(255,32,32,${k*.85})`;x.lineWidth=a.w*2;x.stroke();x.shadowBlur=0;x.strokeStyle=`rgba(255,255,255,${k*(a.b?.8:.45)})`;x.lineWidth=a.w*.5;x.stroke()}
+ps=ps.filter(p=>(p.l-=dt)>0);for(const p of ps){on=1;const k=p.l/p.m,ox=p.x,oy=p.y;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=.985;p.vy*=.985;x.strokeStyle=`rgba(${p.h?"255,255,255":"255,32,32"},${k*.9})`;x.lineWidth=p.s*k;x.beginPath();x.moveTo(ox-p.vx*18,oy-p.vy*18);x.lineTo(p.x,p.y);x.stroke()}
+if(on)requestAnimationFrame(loop);else{run=0;x.clearRect(0,0,innerWidth,innerHeight)}}})();
+
+/* stat light, hanging frame tilt + glare, hero 3D scroll */
+(()=>{const s=$(".stat");s.onpointermove=e=>{const r=s.getBoundingClientRect();s.style.setProperty("--mx",e.clientX-r.left+"px");s.style.setProperty("--my",e.clientY-r.top+"px");s.style.setProperty("--lo",1)};s.onpointerleave=()=>s.style.setProperty("--lo",0);
+const hc=$("#hero .hc");if(!matchMedia("(prefers-reduced-motion:reduce)").matches)addEventListener("scroll",()=>{const p=Math.min(scrollY/innerHeight,1);hc.style.transform=`perspective(1400px) rotateY(${p*6}deg) translate3d(${-p*120}px,${-p*50}px,${p*68}px)`;hc.style.opacity=Math.max(0,1-p*1.2)},{passive:true})})();
+
+/* loader */
+(()=>{const g=$("#gl"),d1=$("#d1"),d2=$("#d2"),st=$("#gls"),W="DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND.".split(" ");
+d1.innerHTML=[0,1,2,3,4,5,6,7,8,9].map(n=>`<span>${n}</span>`).join("");d2.innerHTML=[9,8,7,6,5,4,3,2,1,0].map(n=>`<span>${n}</span>`).join("");st.innerHTML=W.map(w=>`<span style="opacity:0">${w}</span>`).join("");
+document.body.style.overflow="hidden";let n=0,tgt=0,c=0,fin=0;const T=3,tick=()=>{n++;tgt=Math.min(1,n/T)};
+const im=new Image;im.onload=im.onerror=tick;im.src="portrait.jpg";(document.fonts?.ready||Promise.resolve()).then(tick,tick);document.readyState==="complete"?tick():addEventListener("load",tick,{once:true});setTimeout(()=>tgt=1,6000);
+let pt=performance.now();const sp=[...st.children];
+(function f(t){const dt=Math.min(64,t-pt);pt=t;const p=tgt*100;c=Math.min(p,c+Math.max(.15,(p-c)*.006*dt));const v=c/100;
+d1.style.transform=`translateY(${-(c/10)}em)`;d2.style.transform=`translateY(${-(9-c%10)}em)`;g.setAttribute("aria-valuenow",Math.floor(c));
+st.style.filter=`blur(${(1-v)*6}px)`;sp.forEach((s,i)=>s.style.opacity=Math.max(0,Math.min(1,(v-i/sp.length*.7)*3)));
+if(c>=99.999&&!fin){fin=1;$(".gl-c").innerHTML='<span style="line-height:1">100</span>';setTimeout(()=>{g.classList.add("go");setTimeout(()=>{g.remove();document.body.style.overflow="";$$("#hero .rv").forEach(e=>e.classList.add("on"))},1500)},500);return}
+requestAnimationFrame(f)})(pt)})();
+
+/* hero: shattered portrait shards (three.js) */
+(()=>{if(!window.THREE)return;const T=THREE,hs=$("#hs"),r=new T.WebGLRenderer({antialias:true,alpha:true}),lite=matchMedia("(prefers-reduced-motion:reduce)").matches;r.setPixelRatio(Math.min(devicePixelRatio,2));hs.appendChild(r.domElement);r.domElement.style.cssText="position:absolute;inset:0;width:100%;height:100%";
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(35,1,.1,100),G=new T.Group();cam.position.z=10;sc.add(G,new T.AmbientLight(0xffffff,.55));const DL=new T.DirectionalLight(0xffd8c8,.9);DL.position.set(-4,5,6);sc.add(DL);const PL=new T.PointLight(0xff2a3b,0,8);PL.position.z=2;sc.add(PL);
+const tex=new T.TextureLoader().load("portrait.jpg");const mat=new T.MeshStandardMaterial({color:0x171a1b,roughness:.35,metalness:.15,emissive:0xffffff,emissiveMap:tex,emissiveIntensity:.9}),ed=new T.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.22});
+const sd=[];for(let i=0;i<4;i++)for(let j=0;j<5;j++)sd.push([(i+.15+Math.random()*.7)/4,(j+.15+Math.random()*.7)/5]);
+const cells=sd.map((s,k)=>{let q=[[0,0],[1,0],[1,1],[0,1]];sd.forEach((o,m)=>{if(m===k)return;const mx=(s[0]+o[0])/2,my=(s[1]+o[1])/2,nx=o[0]-s[0],ny=o[1]-s[1],out=[];q.forEach((a,i)=>{const b=q[(i+1)%q.length],da=(a[0]-mx)*nx+(a[1]-my)*ny,db=(b[0]-mx)*nx+(b[1]-my)*ny;if(da<=0)out.push(a);if(da*db<0){const t=da/(da-db);out.push([a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t])}});q=out});return q});
+let sh=[],H=5,Wd=4;const build=()=>{sh.forEach(s=>{G.remove(s.m);s.m.geometry.dispose()});sh=[];cells.forEach((q,k)=>{const cx=q.reduce((a,p)=>a+p[0],0)/q.length,cy=q.reduce((a,p)=>a+p[1],0)/q.length,pts=q.map(p=>new T.Vector2(((cx+(p[0]-cx)*.97)-.5)*Wd,((cy+(p[1]-cy)*.97)-.5)*H)),sp=new T.Shape(pts),dp=.06,geo=new T.ExtrudeGeometry(sp,{depth:dp,bevelEnabled:true,bevelThickness:.02,bevelSize:.015,bevelSegments:2});const ps=geo.attributes.position,uv=geo.attributes.uv;for(let i=0;i<ps.count;i++)uv.setXY(i,ps.getX(i)/Wd+.5,ps.getY(i)/H+.5);const m=new T.Mesh(geo,mat);m.add(new T.LineSegments(new T.EdgesGeometry(geo,25),ed));G.add(m);const c=new T.Vector3((cx-.5)*Wd,(cy-.5)*H,0);sh.push({m,dir:new T.Vector3(c.x,c.y,.4+k%3*.25).normalize(),sp:new T.Vector3((Math.random()-.5)*1.6,(Math.random()-.5)*1.6,(Math.random()-.5)*.8),ph:k*1.37})})};
+const size=()=>{const w=hs.clientWidth,hh=hs.clientHeight;r.setSize(w,hh,false);cam.aspect=w/hh;cam.updateProjectionMatrix();const vh=2*10*Math.tan(17.5*Math.PI/180),vw=vh*cam.aspect;H=vh*(w<860?.5:.78);Wd=H*.8;G.position.set(w<860?0:vw*.2,w<860?vh*.18:-vh*.02,0);build()};size();addEventListener("resize",size);
+let mx=0,my=0,rx=0,ry=0,hv=0,sg=0,pt=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth*2-1;my=-(e.clientY/innerHeight*2-1);hv=1},{passive:true});
+(function f(t){requestAnimationFrame(f);if(scrollY>innerHeight*1.2)return;const dt=Math.min((t-pt)/1000,.05);pt=t;const e=k=>1-Math.exp(-k*dt);rx+=((lite?0:-my*.096)-rx)*e(5);ry+=((lite?0:mx*.122)-ry)*e(5);const p=Math.min(scrollY/(innerHeight*.8),1);sg+=(p-sg)*e(8);const h=sg*sg*(3-2*sg);G.rotation.set(rx,ry,0);PL.intensity+=((hv?1.2:0)-PL.intensity)*e(6);
+sh.forEach(s=>{const l=h*Math.max(Wd,H)*.9;s.m.position.set(s.dir.x*l,s.dir.y*l,(lite?0:Math.sin(t/1250+s.ph)*.03)+s.dir.z*l*.6);s.m.rotation.set(s.sp.x*h,s.sp.y*h,s.sp.z*h)});r.render(sc,cam)})(0)})();
+
+/* hanging photo: pendulum physics */
+(()=>{const rig=$("#hr"),sw=$("#hsw"),sd=$("#hsd"),red=matchMedia("(prefers-reduced-motion:reduce)").matches,fine=matchMedia("(hover:hover) and (pointer:fine)").matches;let s=0,v=0,l=0,u=0,dr=0,pid=-1,px=0,pt=performance.now(),vis=1;const cl=(e,t)=>Math.max(-t,Math.min(t,e));
+addEventListener("pointermove",e=>{const t=performance.now(),n=Math.max((t-pt)/1e3,.008),vx=(e.clientX-px)/n;px=e.clientX;pt=t;
+if(dr&&e.pointerId===pid){const r=rig.getBoundingClientRect();u=cl(Math.atan2(-(e.clientX-(r.left+r.width/2)),Math.max(e.clientY-(r.top+8),60)),.38);return}
+if(red||!fine||!vis)return;const r=rig.getBoundingClientRect(),d=Math.abs(e.clientX-(r.left+r.width/2))+Math.max(0,Math.abs(e.clientY-(r.top+r.height/2))-r.height/2);v+=cl(-vx*9e-4*Math.max(0,1-d/900),.25)},{passive:true});
+sw.onpointerdown=e=>{dr=1;pid=e.pointerId;sw.setPointerCapture?.(e.pointerId);sw.style.cursor="grabbing";px=e.clientX};
+const up=e=>{if(e.pointerId===pid){dr=0;pid=-1;u=0;sw.style.cursor=""}};addEventListener("pointerup",up);addEventListener("pointercancel",up);
+new IntersectionObserver(([e])=>vis=e.isIntersecting,{rootMargin:"200px"}).observe(rig);
+let ct=performance.now();(function f(n){requestAnimationFrame(f);const t=Math.min((n-ct)/1e3,.05);ct=n;if(!vis&&!dr)return;v+=-(dr?70:26)*(s-(dr?u:0))*t;v*=Math.exp(-3.2*t);s+=v*t;if(Math.abs(s)>.38){s=Math.sign(s)*.38;v*=-.3}l+=(v*.6-l)*(1-Math.exp(-6*t));const o=s*180/Math.PI;sw.style.transform=`rotateZ(${o}deg) rotateY(${cl(l,.4)*30}deg)`;sd.style.transform=`translateX(${-o*2.2}px) rotateZ(${o*.8}deg)`})(ct)})();
+
+/* projects: sticky 420vh, cards fly in along a rail then settle into a grid */
+(()=>{const sec=$("#projects"),gd=$("#gd"),cards=$$(".cl"),N=cards.length,RAIL=[[0,3,-60],[-10,2,-34],[-12,.5,-14],[-7,-.4,-1],[0,-.8,3.2],[7,-.4,-1],[12,.6,-12],[9,1.6,-26],[2,2.2,-34]],SP=.13,RS=1.7,FS=.35,TOT=RS+FS+(N-1)*SP+.12,cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ux=e=>e<.5?4*e*e*e:1-(-2*e+2)**3/2;
+const cr=t=>{const n=RAIL.length-1,f=t*n,i=Math.min(Math.floor(f),n-1),u=f-i,a=RAIL[Math.max(i-1,0)],b=RAIL[i],c=RAIL[i+1],d=RAIL[Math.min(i+2,n)];return[0,1,2].map(k=>.5*(2*b[k]+(-a[k]+c[k])*u+(2*a[k]-5*b[k]+4*c[k]-d[k])*u*u+(-a[k]+3*b[k]-3*c[k]+d[k])*u*u*u))};
+let on=0,U=1,G=[];const cols=Math.ceil(N/2);
+const lay=()=>{const vw=innerWidth,vh=innerHeight;U=vh/(2*9*Math.tan(21*Math.PI/180));gd.style.setProperty("--pp",9*U+"px");const g=10,top=250,ah=vh-top-30,cw=Math.min((vw*.92-g*(cols-1))/cols,(ah-g)/2*.5625),ch=cw*16/9,x0=-(cols*cw+(cols-1)*g)/2+cw/2,y0=top+(ah-(2*ch+g))/2+ch/2-vh/2;G=cards.map((_,i)=>[x0+(i%cols)*(cw+g),y0+Math.floor(i/cols)*(ch+g)]);cards.forEach(c=>{c.style.setProperty("--cw",cw+"px");c.style.setProperty("--ch",ch+"px")})};
+const upd=()=>{if(!on)return;const r=sec.getBoundingClientRect(),p=cl(-r.top/(r.height-innerHeight));cards.forEach((c,i)=>{const s=Math.max(0,p*TOT-i*SP),rail=cl(s/RS),fly=cl((s-RS)/FS),op=s<=0?0:Math.min(1,s/.12);if(!op){c.style.visibility="hidden";return}const q=cr(rail);let x=q[0]*U,y=-q[1]*U,z=q[2]*U,sc=2.1,ry=cl(-q[0]*2.5,-35,35);if(fly>0){const f=ux(fly);x+=(G[i][0]-x)*f;y+=(G[i][1]-y)*f;z*=1-f;sc+=(1-sc)*f;ry*=1-f}c.style.visibility="";c.style.opacity=op;c.style.transform=`translate3d(${x}px,${y}px,${z}px) rotateY(${ry}deg) scale(${sc})`})};
+const mode=()=>{const w=innerWidth>=860&&!matchMedia("(prefers-reduced-motion:reduce)").matches;if(w&&!on){on=1;sec.classList.add("pin");cards.forEach(c=>c.classList.remove("rv"))}if(!w&&on){on=0;sec.classList.remove("pin");cards.forEach(c=>{c.removeAttribute("style");c.classList.add("rv","on")})}if(on)lay();upd()};
+mode();addEventListener("resize",mode);addEventListener("scroll",upd,{passive:true});
+const tt=document.createElement("div");tt.className="glass tt";tt.innerHTML="<small></small><b></b><em></em>";document.body.appendChild(tt);
+cards.forEach((c,i)=>{c.addEventListener("pointerenter",()=>{if(!on)return;tt.children[0].textContent=clips[i][3]==="SHORT"?"Short":"Reel";tt.children[1].textContent=clips[i][1].replace(/&amp;/g,"&");tt.children[2].textContent=clips[i][2];tt.style.opacity=1});c.addEventListener("pointermove",e=>tt.style.transform=`translate(${Math.min(e.clientX+16,innerWidth-270)}px,${e.clientY+16}px)`);c.addEventListener("pointerleave",()=>tt.style.opacity=0)})})();
+
+/* venom buttons: dark glossy pill, tendrils reach for the cursor */
+$$("[data-venom]").forEach(b=>{const c=document.createElement("canvas"),x=c.getContext("2d"),R=Math.min(devicePixelRatio||1,2),P=70;c.style.cssText="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:-1";b.prepend(c);b.style.background="none";b.style.border="0";
+let W,H,mx=0,my=0,hv=0,tg=0,run=0;const sz=()=>{W=b.offsetWidth;H=b.offsetHeight;c.width=(W+P*2)*R;c.height=(H+P*2)*R;c.style.width=W+P*2+"px";c.style.height=H+P*2+"px"};sz();addEventListener("resize",sz);
+const S=Array.from({length:8},(_,i)=>({a:(i+.5)/8,ph:i*1.7})),q=(f,a,b,c)=>(1-f)*(1-f)*a+2*(1-f)*f*b+f*f*c;
+function draw(t){x.setTransform(R,0,0,R,0,0);x.clearRect(0,0,W+P*2,H+P*2);const rad=H/2;
+for(const s of S){const top=s.a<.5,u=top?s.a*2:(s.a-.5)*2,bx=P+rad+(W-2*rad)*u,by=P+(top?0:H),tx=mx-bx,ty=my-by,d=Math.hypot(tx,ty)||1,L=Math.min(d,60+30*Math.sin(t/400+s.ph))*hv,nx=-ty/d,ny=tx/d,w=Math.sin(t/260+s.ph)*8*hv,ex=bx+tx/d*L+nx*w,ey=by+ty/d*L+ny*w,cx=bx+tx/d*L*.5-nx*w,cy=by+ty/d*L*.5-ny*w;
+for(let k=0;k<6;k++){const f=k/6,g=(k+1)/6;x.beginPath();x.moveTo(q(f,bx,cx,ex),q(f,by,cy,ey));x.lineTo(q(g,bx,cx,ex),q(g,by,cy,ey));x.lineWidth=(1-f)*9*hv+1;x.lineCap="round";x.strokeStyle="#0a0204";x.shadowColor="rgba(255,42,59,.8)";x.shadowBlur=10*hv;x.stroke()}}
+x.shadowColor=`rgba(255,30,50,${.45+.4*hv})`;x.shadowBlur=18+16*hv;const gr=x.createLinearGradient(0,P,0,P+H);gr.addColorStop(0,"#2a0509");gr.addColorStop(.5,"#0d0204");gr.addColorStop(1,"#050102");x.fillStyle=gr;x.beginPath();x.roundRect(P,P,W,H,rad);x.fill();x.shadowBlur=0;x.lineWidth=1.2;x.strokeStyle=`rgba(255,70,90,${.45+.4*hv})`;x.stroke();
+const g2=x.createLinearGradient(0,P,0,P+H*.5);g2.addColorStop(0,"rgba(255,255,255,.18)");g2.addColorStop(1,"rgba(255,255,255,0)");x.fillStyle=g2;x.beginPath();x.roundRect(P+4,P+3,W-8,H*.5,rad);x.fill()}
+function loop(t){hv+=(tg-hv)*.12;draw(t);if(hv>.01||tg)requestAnimationFrame(loop);else run=0}
+addEventListener("pointermove",e=>{const r=b.getBoundingClientRect();mx=e.clientX-r.left+P;my=e.clientY-r.top+P;const dx=Math.max(r.left-e.clientX,0,e.clientX-r.right),dy=Math.max(r.top-e.clientY,0,e.clientY-r.bottom);tg=Math.hypot(dx,dy)<110?1:0;if(!run&&(tg||hv>.01)){run=1;requestAnimationFrame(loop)}},{passive:true});draw(0)});
+addEventListener("scroll",()=>$(".nb").classList.toggle("sc",scrollY>50),{passive:true});
+</script>
 </body>
 </html>
