@@ -215,7 +215,7 @@ footer a:hover{color:var(--r2)}
 #projects.pin .ci{display:none}
 #projects.pin .ct{transition:transform .3s}#projects.pin .cl:hover .ct{transform:scale(1.1)}
 </style>
-</head>
+<link rel="stylesheet" href="studio.css"></head>
 <body>
 <div class="gl" id="gl" role="progressbar" aria-label="DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND."><div class="gl-v"></div><div class="gl-c" aria-hidden="true"><span class="gl-d"><span id="d1"></span></span><span class="gl-d"><span id="d2"></span></span></div><div class="gl-m"><p class="gl-s" id="gls" aria-hidden="true"></p><p class="gl-f f0" aria-hidden="true">DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND.</p><p class="gl-f f1" aria-hidden="true">DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND.</p><p class="gl-f f2" aria-hidden="true">DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND.</p><p class="gl-f f3" aria-hidden="true">DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND.</p><p class="gl-f f4" aria-hidden="true">DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND.</p></div></div>
 <canvas class="spark" id="sp" aria-hidden="true"></canvas>
@@ -223,7 +223,7 @@ footer a:hover{color:var(--r2)}
 
 <nav><div class="nb glass">
 <a href="#hero" class="logo"><b>J</b>AGADEESH V.</a>
-<div class="nl" id="nl"><a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+<div class="nl" id="nl"><a href="#services">Services</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
 <a href="#contact" class="btn red">Let’s Talk</a>
 <button class="mb glass" id="mb" aria-label="Toggle menu" aria-expanded="false">☰</button>
 </div></nav>
@@ -232,11 +232,11 @@ footer a:hover{color:var(--r2)}
 <section id="hero">
 <div class="hs" id="hs" aria-hidden="true"></div>
 <div class="hc">
-<span class="ey rv">Graphic Designer • Motion Graphics Artist</span>
+<span class="ey rv">Design in motion • Selected work</span>
 <h1 class="rv" style="--d:.1s">Jagadeesh V</h1>
-<div class="sub rv" style="--d:.2s"><span>Graphic Designer</span><i>/</i><span>Motion Artist</span></div>
-<p class="tg rv" style="--d:.3s">Design in motion. Motion graphics for television, film advertisements and electronic media, built closely with directors and creative teams.</p>
-<div class="bt rv" style="--d:.4s"><a href="#projects" class="btn vn" data-venom>Explore my work</a><a href="#contact" class="btn glass gh">Get in touch</a></div>
+<div class="sub rv" style="--d:.2s"><span>Graphic Designer</span><i>/</i><span>Motion Artist</span><i>/</i><span>Video Editor</span></div>
+<p class="tg rv" style="--d:.3s">I edit history stories, create motion graphics for TV and film ads, and design short-form campaigns for brands.</p>
+<div class="bt rv" style="--d:.4s"><button id="watch" class="btn red">▶ Watch showreel</button><a href="#projects" class="btn vn" data-venom>Explore my work</a><a class="btn glass gh" href="Jagadeesh-V.pdf" download>Resume ↓</a></div>
 </div>
 <div class="in" style="width:100%"><div class="reel glass rv" style="--d:.5s">
 <div class="rs" id="rs"><video id="rv" src="showreel.mp4" muted loop playsinline preload="metadata"></video><span class="rt">SHOWREEL</span></div>
@@ -252,13 +252,22 @@ footer a:hover{color:var(--r2)}
 
 <div class="mq" aria-label="Character gallery"><div class="mt" id="mt"></div></div>
 
-<section id="projects"><div class="in">
+<section id="projects"><div class="credits">Selected collaborations <a href="#history">Keerthi History ↗</a><span id="brands"></span></div><div class="in">
 <div class="hd rv"><small>Featured Works</small><h2>Projects.</h2><b></b></div>
-<div class="fl rv" id="fl"><button class="chip on" data-f="all">All</button><button class="chip" data-f="SHORT">Shorts</button><button class="chip" data-f="REEL">Reels</button></div>
-<div class="gd grid-blur" id="gd"></div>
+<div class="fl rv" id="fl"></div><div class="center studies"><a class="chip" href="#posters" id="posterLink">Posters (7) ↓</a><a class="chip" href="#lab" id="logoLink">Logo animation ↘</a><a class="chip" href="https://www.behance.net/nottyjagadeesh">Behance ↗</a></div>
+<div class="gd grid-blur" id="gd"></div><div class="center"><button class="btn glass" id="more">Show all projects</button></div>
 </div></section>
 
-<section id="about"><div class="in ab">
+<section id="posters"><div class="in">
+<div class="hd"><small>Print &amp; advertising • 07 works</small><h2>Poster design.</h2><b></b></div>
+<div id="prints"></div>
+<div class="center"><a class="btn glass" href="https://www.behance.net/gallery/197053663/Posters" target="_blank" rel="noopener">View on Behance ↗</a></div>
+</div></section>
+<dialog id="viewer" aria-labelledby="printName">
+<button class="chip" id="dismiss" aria-label="Close poster">✕</button>
+<img id="printImage" alt="">
+<div class="printNav"><button class="chip" id="prevPrint" aria-label="Previous poster">←</button><div><small id="printCount"></small><h3 id="printName"></h3></div><button class="chip" id="nextPrint" aria-label="Next poster">→</button></div>
+</dialog><section id="history"><div class="in"><div class="hd rv"><small>Case study / 01   •   Aug 2022 – Jul 2024</small><h2>Keerthi History.</h2><b></b></div><div class="story"><div><h3>Editing history for YouTube</h3><p>My job was to make historical stories easy to follow on a small screen. I cut the narration and visuals in Premiere Pro, used After Effects for transitions and motion graphics, and designed thumbnails in Photoshop.</p><p>On the finishing pass, I balanced audio, corrected colour and timed subtitles to the narration.</p><a class="btn red" href="#projects" id="historyLink">View six shorts ↑</a></div><div id="shorts"></div></div></div></section><section id="lab"><div class="in"><div class="hd rv"><small>Behind the scenes / Interactive poster study</small><h2>Before & after.</h2><b></b></div><div class="story"><div class="stage"><img src="portrait.jpg" alt="Original portrait"><div id="finish"><img src="portrait.jpg" alt=""><strong id="headline">JAGA<br>DEESH<span>.</span></strong><small>EDITING &nbsp; / &nbsp; MOTION &nbsp; / &nbsp; DESIGN</small></div><i></i><input aria-label="Show more of the finished poster" type="range" value="62" id="split"></div><div><h3>Portrait to title card</h3><p>Drag across the portrait to compare the source photo with this web poster. Scrub the timeline to see how the colour, typography and movement build up.</p><div id="steps"></div><button class="chip" id="modeSwitch">Try logo animation ↗</button><input type="range" id="scrub" value="100" aria-label="Motion playground timeline"><p id="caption"></p><button class="btn red" id="run">▶ Play sequence</button> <button class="btn glass" id="sound">Sound off</button></div></div></div></section><section id="process"><div class="in"><div class="hd rv"><small>From brief to delivery</small><h2>Creative process.</h2><b></b></div><div id="flow"></div></div></section><section id="services"><div class="in"><div class="hd rv"><small>Work with me</small><h2>Services.</h2><b></b></div><div id="offers"></div></div></section><section id="about"><div class="in ab">
 <div>
 <div class="hd rv" style="text-align:left;margin-bottom:32px"><small>The Person Behind The Frame</small><h2>About Jagadeesh.</h2><b style="margin-left:0"></b></div>
 <div class="red-halo" aria-hidden="true"></div><div class="ap glass rv" style="position:relative">
@@ -298,13 +307,20 @@ footer a:hover{color:var(--r2)}
 
 <section id="skills"><div class="in">
 <div class="hd rv"><small>Arsenal &amp; Expertise</small><h2>Technical Skills.</h2><b></b></div>
-<div class="sk grid-blur" id="sk"></div>
+<div class="sk grid-blur" id="sk"></div><div id="ai-skills" aria-labelledby="ai-title">
+<div class="hd"><small>Creative work &amp; code</small><h2 id="ai-title">AI Skills.</h2><b></b></div>
+<div class="ai-list">
+<article><h3>Prompt engineering</h3><p>Describe the shot, lighting and camera movement, then refine the prompt for a consistent visual style.</p></article>
+<article><h3>ChatGPT</h3><p>Turn a creative brief into script ideas, opening hooks and storyboard notes.</p></article>
+<article><h3>Codex</h3><p>Build interactive web layouts and prototype motion effects with code.</p></article>
+<article><h3>Claude Code</h3><p>Trace bugs, simplify code and refine website interactions.</p></article>
+</div></div>
 <div class="hd rv" style="margin:90px 0 0"><small>Software &amp; Tools</small><h2 style="font-size:clamp(34px,6vw,60px)">My Arsenal.</h2></div>
 <div class="tl grid-blur" id="tl"></div>
 </div></section>
 
-<section id="contact"><div class="in">
-<div class="hd rv"><small>Get In Touch</small><h2>Contact.</h2><b></b></div>
+<div id="reviews"></div><section id="contact"><div class="center" id="direct"><a class="btn red" href="https://wa.me/919092387626">WhatsApp ↗</a><a class="btn glass" href="Jagadeesh-V.pdf" download>Download resume ↓</a></div><div class="in">
+<div class="hd rv"><small>Get In Touch</small><h2>Let’s create together.</h2><b></b></div>
 <div class="cw"><div class="red-halo" aria-hidden="true"></div>
 <div class="cc glass rv">
 <a class="m" href="mailto:jaga9346@gmail.com"><small>Email</small><b>jaga9346@gmail.com</b></a>
@@ -329,19 +345,18 @@ footer a:hover{color:var(--r2)}
 <nav><a href="https://www.behance.net/nottyjagadeesh" target="_blank" rel="noopener">Behance</a><a href="https://www.instagram.com/jagadeesh_viswanthan__/" target="_blank" rel="noopener">Instagram</a><a href="https://twitter.com/jagajag50084328" target="_blank" rel="noopener">Twitter</a><a href="mailto:jaga9346@gmail.com">Email</a></nav>
 </div></footer>
 
-<div id="md" role="dialog" aria-modal="true"><button class="glass" id="mx" aria-label="Close">✕</button><video id="mv" controls playsinline></video></div>
+<div id="track"></div><div id="playCursor">▶ PLAY</div><div id="md" role="dialog" aria-modal="true"><button class="glass" id="mx" aria-label="Close">✕</button><video id="mv" controls playsinline></video></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="three.min.js"></script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const clips=[["tun-tun-aunty","The Real Tun Tun Aunty","Keerthi History · Shorts","SHORT"],["ravan-sita","Why Ravan Didn't Harm Sita","Keerthi History · Ramayan","SHORT"],["mughal-emperors","How Mughal Emperors Died","Keerthi History · Mughal","SHORT"],["unfamiliar-india","3 Unfamiliar Things Discovered in India","Keerthi History · Facts","SHORT"],["jodhpur-curse","The Jodhpur Curse","Keerthi History · History","SHORT"],["black-magic-capital","Black Magic Capital of India","Keerthi History · History","SHORT"]];
 for(let i=7;i<=14;i++){const n=String(i).padStart(2,"0");clips.push(["reel-"+n,"Reel Edit "+n,"Motion graphics · Reel","REEL"])}
 clips.push(["restaurant-promo","Restaurant Promo","Client Work · Promo","REEL"],["scholarship","Scholarship Reel","Client Work · Education","REEL"],["skin-cream","Skin Care Cream","Client Work · Product","REEL"],["dental-problems","Dental Problems","Client Work · Health Reel","REEL"],["breast-milk","Breast Milk Tips","Client Work · Health Reel","REEL"],["pcos-awareness","PCOS Awareness","Client Work · Health Reel","REEL"],["gynic-travel","Travel &amp; Pregnancy Care","Client Work · Health Reel","REEL"],["foods-pregnancy","Foods During Pregnancy","Client Work · Health Reel","REEL"]);
-$("#gd").innerHTML=clips.map(c=>`<a class="cl glass gh rv" data-t="${c[3]}" data-s="${c[0]}.mp4" tabindex="0" role="button" aria-label="Play ${c[1]}"><div class="ct"><video src="${c[0]}.mp4" muted loop playsinline preload="metadata"></video><span>${c[3]}</span></div><div class="ci"><h3>${c[1]}</h3><p>${c[2]}</p></div></a>`).join("");
+clips.push(["flight","Flight","Nike / Jordan · 01:04","REEL"]);$("#gd").innerHTML=clips.map(c=>`<a class="cl glass gh rv" data-t="${c[3]}" data-s="${c[0]}.mp4" tabindex="0" role="button" aria-label="Play ${c[1]}"><div class="ct"><video poster="assets/${c[0]}.webp" src="${c[0]}.mp4" muted loop playsinline preload="none"></video><span>${c[3]}</span></div><div class="ci"><h3>${c[1]}</h3><p>${c[2]}</p></div></a>`).join("");
 const ch=Array.from({length:25},(_,i)=>`<img src="characters/char-${String(i+1).padStart(2,"0")}.jpg" alt="" loading="lazy">`).join("");
 $("#mt").innerHTML=ch+ch;
-const sk=[["Video Editing",95],["Motion Graphics & 2D Animation",92],["Branding & Logo Animation",85],["Poster & Digital Painting",80],["Matte Painting & Photo Retouching",75],["Graphic Design",88],["Marketing & Content Writing",78],["Content Creation & Personal Branding",80],["Project Management",75],["Photography",72]];
-$("#sk").innerHTML=sk.map(s=>`<div class="glass gh rv"><h4>${s[0].replace(/&/g,"&amp;")}</h4><span class="chip">${s[1]}%</span></div>`).join("");
+
 const tl=[["Pr","#9999ff","#00005b","Premiere"],["Ae","#9999ff","#00005b","After Effects"],["Ps","#31a8ff","#001e36","Photoshop"],["Ai","#ff9a00","#330000","Illustrator"],["Lr","#31a8ff","#001e36","Lightroom"],["Id","#ff3366","#49021f","InDesign"]];
 $("#tl").innerHTML=tl.map(t=>`<div class="glass gh rv"><b style="background:${t[1]};color:${t[2]};box-shadow:0 0 0 1px ${t[1]}66,0 0 14px -4px ${t[1]}">${t[0]}</b><span>${t[3]}</span></div>`).join("");
 
@@ -354,13 +369,14 @@ $$(".cn").forEach(e=>co.observe(e));
 
 $("#fl").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#fl button").forEach(x=>x.classList.toggle("on",x===b));$$(".cl").forEach(c=>c.classList.toggle("hide",b.dataset.f!=="all"&&c.dataset.t!==b.dataset.f))};
 const md=$("#md"),mv=$("#mv");
-const open=s=>{mv.src=s;md.classList.add("on");mv.play()},close=()=>{md.classList.remove("on");mv.pause();mv.removeAttribute("src")};
+let focusBefore;
+const open=s=>{focusBefore=document.activeElement;mv.src=s;md.classList.add("on");$("#mx").focus();mv.play().catch(()=>{})},close=()=>{if(!md.classList.contains("on"))return;md.classList.remove("on");mv.pause();mv.removeAttribute("src");mv.load();focusBefore?.focus({preventScroll:true})};
 $$(".cl").forEach(c=>{const v=c.querySelector("video");c.onmouseenter=()=>v.play().catch(()=>{});c.onmouseleave=()=>{v.pause();v.currentTime=0};c.onclick=()=>open(c.dataset.s);c.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open(c.dataset.s)}}});
 $("#mx").onclick=close;md.onclick=e=>{if(e.target===md)close()};document.onkeydown=e=>{if(e.key==="Escape")close()};
 
 (()=>{const v=$("#rv"),F=24,pad=n=>String(n).padStart(2,"0");
 const fmt=t=>{if(!isFinite(t)||t<0)t=0;const s=Math.floor(t);return[Math.floor(s/3600),Math.floor(s/60)%60,s%60,Math.floor(t*F)%F].map(pad).join(":")};
-v.onloadedmetadata=()=>$("#tt").textContent=fmt(v.duration);
+v.onloadedmetadata=()=>$("#tt").textContent=fmt(v.duration);if(v.readyState)v.onloadedmetadata();
 v.ontimeupdate=()=>{$("#tn").textContent=fmt(v.currentTime);if(v.duration)$("#rp").style.background=`linear-gradient(90deg,#ff2a3b ${v.currentTime/v.duration*100}%,rgba(255,255,255,.12) 0)`};
 $("#rs").onclick=()=>v.paused?v.play():v.pause();
 $("#rp").onclick=e=>{const r=e.currentTarget.getBoundingClientRect();if(v.duration)v.currentTime=(e.clientX-r.left)/r.width*v.duration};
@@ -375,21 +391,21 @@ if(r.ok&&d.success){f.reset();alert("Thanks! Your message has been sent.")}else 
 catch(x){alert("Network error. Please email me at jaga9346@gmail.com.")}
 b.disabled=false;b.textContent=t});
 
-/* red particle field (three.js) */
+</script><script>/* red particle field (three.js) */
 (()=>{if(!window.THREE||matchMedia("(prefers-reduced-motion:reduce)").matches)return;const T=THREE,r=new T.WebGLRenderer({alpha:true}),el=r.domElement;r.setPixelRatio(Math.min(devicePixelRatio,1.5));r.setSize(innerWidth,innerHeight);el.id="bg3";document.body.prepend(el);
 const sc=new T.Scene(),cam=new T.PerspectiveCamera(60,innerWidth/innerHeight,.1,100),N=1500,D=60,P=new Float32Array(N*3),S=new Float32Array(N),Z=new Float32Array(N);
 for(let i=0;i<N;i++){P.set([(Math.random()-.5)*40,(Math.random()-.5)*24,-Math.random()*D],i*3);S[i]=Math.random();Z[i]=1+Math.random()*3}
 const g=new T.BufferGeometry();g.setAttribute("position",new T.BufferAttribute(P,3));g.setAttribute("aSeed",new T.BufferAttribute(S,1));g.setAttribute("aSize",new T.BufferAttribute(Z,1));
 const m=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{uT:{value:0},uTr:{value:0},uM:{value:new T.Vector2()},uPR:{value:r.getPixelRatio()},uC:{value:0},uA:{value:innerWidth/innerHeight},uK:{value:[0,1,2,3].map(()=>new T.Vector3(0,0,-99))}},
-vertexShader:`attribute float aSeed;attribute float aSize;uniform float uT,uTr,uPR,uC,uA;uniform vec3 uK[4];uniform vec2 uM;varying float vA;void main(){vec3 p=position;p.x+=sin(uT*(.12+aSeed*.2)+aSeed*31.)*(.4+aSeed*.6);p.y+=cos(uT*(.1+aSeed*.18)+aSeed*17.)*(.4+aSeed*.6);float z=mod(p.z+uTr+uT*.25+${D}.,${D}.+6.)-${D}.;p.z=z;float n=clamp((z+${D}.)/(${D}.+6.),0.,1.);p.xy+=uM*n*n*1.6;vec4 mv=modelViewMatrix*vec4(p,1.);vec4 c0=projectionMatrix*mv;vec2 nd=c0.xy/c0.w;for(int i=0;i<4;i++){float ag=uC-uK[i].z;if(ag>0.&&ag<4.){vec2 d=nd-uK[i].xy;d.x*=uA;float di=length(d),re=.15+ag*.55,fa=exp(-di*di/(re*re*.35)),en=ag*exp(-ag*2.2)*6.;vec2 dr=di>.0001?d/di:vec2(0.,1.);dr.x/=uA;mv.xy+=dr*fa*en*.22*-mv.z;}}gl_Position=projectionMatrix*mv;gl_PointSize=aSize*uPR*(60./-mv.z)*(.8+n*n*1.8);float pu=.75+.25*sin(uT*(.6+aSeed)+aSeed*50.);vA=smoothstep(-${D}.,-${D}.+14.,z)*(1.-smoothstep(2.,5.5,z))*pu*(.35+aSeed*.65)*(.55+n*.75)}`,
-fragmentShader:`varying float vA;void main(){float d=length(gl_PointCoord-.5);float a=(exp(-d*d*60.)+exp(-d*d*7.)*.4)*vA;if(a<.003)discard;gl_FragColor=vec4(mix(vec3(.75,.03,.08),vec3(1.,.32,.3),a),a)}`});
+vertexShader:`attribute float aSeed;attribute float aSize;uniform float uT,uTr,uPR,uC,uA;uniform vec3 uK[4];uniform vec2 uM;varying float vA;void main(){vec3 p=position;p.x+=sin(uT*(.12+aSeed*.2)+aSeed*31.)*(.4+aSeed*.6);p.y+=cos(uT*(.1+aSeed*.18)+aSeed*17.)*(.4+aSeed*.6);float z=mod(p.z+uTr+uT*.25+${D}.,${D}.+6.)-${D}.;p.z=z;float n=clamp((z+${D}.)/(${D}.+6.),0.,1.);p.xy+=uM*n*n*1.6;vec4 mv=modelViewMatrix*vec4(p,1.);vec4 c0=projectionMatrix*mv;vec2 nd=c0.xy/c0.w;for(int i=0;i<4;i++){float ag=uC-uK[i].z;if(ag>0.&&ag<4.){vec2 d=nd-uK[i].xy;d.x*=uA;float di=length(d),re=.15+ag*.55,fa=exp(-di*di/(re*re*.35)),en=ag*exp(-ag*2.2)*6.;vec2 dr=di>.0001?d/di:vec2(0.,1.);dr.x/=uA;mv.xy+=dr*fa*en*.22*-mv.z;}}gl_Position=projectionMatrix*mv;gl_PointSize=aSize*uPR*(60./-mv.z)*(.8+n*n*1.8);float pu=.75+.25*sin(uT*(.6+aSeed)+aSeed*50.);vA=smoothstep(-${D}.,-${D}.+14.,z)*(1.-smoothstep(2.,5.5,z))*pu*(.35+aSeed*.65)*(.55+n*.75);}`,
+fragmentShader:`varying float vA;void main(){float d=length(gl_PointCoord-.5);float a=(exp(-d*d*60.)+exp(-d*d*7.)*.4)*vA;if(a<.003)discard;gl_FragColor=vec4(mix(vec3(.75,.03,.08),vec3(1.,.32,.3),a),a);}`});
 sc.add(new T.Points(g,m));let mx=0,my=0,cx=0,cy=0;
 addEventListener("pointermove",e=>{mx=e.clientX/innerWidth*2-1;my=-(e.clientY/innerHeight*2-1)},{passive:true});
 let ki=0;addEventListener("pointerdown",e=>{if(e.target.closest("a,button,input,textarea,video"))return;m.uniforms.uK.value[ki++%4].set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight*2-1),m.uniforms.uC.value)});
 addEventListener("resize",()=>{m.uniforms.uA.value=innerWidth/innerHeight;r.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()});
 (function f(t){cx+=(mx-cx)*.05;cy+=(my-cy)*.05;m.uniforms.uT.value=m.uniforms.uC.value=t/1000;m.uniforms.uTr.value=scrollY*.012;m.uniforms.uM.value.set(cx,cy);r.render(sc,cam);requestAnimationFrame(f)})(0)})();
 
-/* spark cursor */
+</script><script>/* spark cursor */
 (()=>{const c=$("#sp");if(!c||matchMedia("(prefers-reduced-motion:reduce)").matches||!matchMedia("(pointer:fine)").matches)return;const x=c.getContext("2d"),R=Math.min(devicePixelRatio||1,2);
 const rs=()=>{c.width=innerWidth*R;c.height=innerHeight*R};rs();addEventListener("resize",rs);
 let ps=[],ar=[],tr=[],lx=-999,ly=-999,run=0,pw=0;
@@ -414,16 +430,16 @@ const hc=$("#hero .hc");if(!matchMedia("(prefers-reduced-motion:reduce)").matche
 (()=>{const g=$("#gl"),d1=$("#d1"),d2=$("#d2"),st=$("#gls"),W="DESIGN IN MOTION. GRAPHICS THAT MOVE YOUR BRAND.".split(" ");
 d1.innerHTML=[0,1,2,3,4,5,6,7,8,9].map(n=>`<span>${n}</span>`).join("");d2.innerHTML=[9,8,7,6,5,4,3,2,1,0].map(n=>`<span>${n}</span>`).join("");st.innerHTML=W.map(w=>`<span style="opacity:0">${w}</span>`).join("");
 document.body.style.overflow="hidden";let n=0,tgt=0,c=0,fin=0;const T=3,tick=()=>{n++;tgt=Math.min(1,n/T)};
-const im=new Image;im.onload=im.onerror=tick;im.src="hero-portrait.jpg";(document.fonts?.ready||Promise.resolve()).then(tick,tick);document.readyState==="complete"?tick():addEventListener("load",tick,{once:true});setTimeout(()=>tgt=1,6000);
+setTimeout(()=>tgt=1,650);const im=new Image;im.onload=im.onerror=tick;im.src="hero-portrait.jpg";(document.fonts?.ready||Promise.resolve()).then(tick,tick);document.readyState==="complete"?tick():addEventListener("load",tick,{once:true});setTimeout(()=>tgt=1,6000);
 let pt=performance.now();const sp=[...st.children];
-(function f(t){const dt=Math.min(64,t-pt);pt=t;const p=tgt*100;c=Math.min(p,c+Math.max(.15,(p-c)*.006*dt));const v=c/100;
+(function f(t){const dt=Math.min(64,t-pt);pt=t;const p=tgt*100;c=Math.min(p,c+Math.max(.15,(p-c)*.024*dt));const v=c/100;
 d1.style.transform=`translateY(${-(c/10)}em)`;d2.style.transform=`translateY(${-(9-c%10)}em)`;g.setAttribute("aria-valuenow",Math.floor(c));
 st.style.filter=`blur(${(1-v)*6}px)`;sp.forEach((s,i)=>s.style.opacity=Math.max(0,Math.min(1,(v-i/sp.length*.7)*3)));
-if(c>=99.999&&!fin){fin=1;$(".gl-c").innerHTML='<span style="line-height:1">100</span>';setTimeout(()=>{g.classList.add("go");setTimeout(()=>{g.remove();document.body.style.overflow="";$$("#hero .rv").forEach(e=>e.classList.add("on"))},1500)},500);return}
+if(c>=99.999&&!fin){fin=1;$(".gl-c").innerHTML='<span style="line-height:1">100</span>';setTimeout(()=>{g.classList.add("go");setTimeout(()=>{g.remove();document.body.style.overflow="";$$("#hero .rv").forEach(e=>e.classList.add("on"))},650)},50);return}
 requestAnimationFrame(f)})(pt)})();
 
-/* hero: shattered portrait shards (three.js) */
-(()=>{if(!window.THREE)return;const T=THREE,hs=$("#hs"),r=new T.WebGLRenderer({antialias:true,alpha:true}),lite=matchMedia("(prefers-reduced-motion:reduce)").matches;r.setPixelRatio(Math.min(devicePixelRatio,2));hs.appendChild(r.domElement);r.domElement.style.cssText="position:absolute;inset:0;width:100%;height:100%";
+</script><script>/* hero: shattered portrait shards (three.js) */
+(()=>{if(!window.THREE||!document.createElement("canvas").getContext("webgl"))return;const T=THREE,hs=$("#hs"),r=new T.WebGLRenderer({antialias:true,alpha:true}),lite=matchMedia("(prefers-reduced-motion:reduce)").matches;r.setPixelRatio(Math.min(devicePixelRatio,2));hs.appendChild(r.domElement);r.domElement.style.cssText="position:absolute;inset:0;width:100%;height:100%";
 const sc=new T.Scene(),cam=new T.PerspectiveCamera(35,1,.1,100),G=new T.Group();cam.position.z=10;sc.add(G,new T.AmbientLight(0xffffff,.55));const DL=new T.DirectionalLight(0xffd8c8,.9);DL.position.set(-4,5,6);sc.add(DL);const PL=new T.PointLight(0xff2a3b,0,8);PL.position.z=2;sc.add(PL);
 const tex=new T.TextureLoader().load("hero-portrait.jpg");const mat=new T.MeshStandardMaterial({color:0x171a1b,roughness:.35,metalness:.15,emissive:0xffffff,emissiveMap:tex,emissiveIntensity:.9}),ed=new T.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.22});
 const sd=[];for(let i=0;i<4;i++)for(let j=0;j<5;j++)sd.push([(i+.15+Math.random()*.7)/4,(j+.15+Math.random()*.7)/5]);
@@ -434,7 +450,7 @@ let mx=0,my=0,rx=0,ry=0,hv=0,sg=0,pt=0;addEventListener("pointermove",e=>{mx=e.c
 (function f(t){requestAnimationFrame(f);if(scrollY>innerHeight*1.2)return;const dt=Math.min((t-pt)/1000,.05);pt=t;const e=k=>1-Math.exp(-k*dt);rx+=((lite?0:-my*.096)-rx)*e(5);ry+=((lite?0:mx*.122)-ry)*e(5);const p=Math.min(scrollY/(innerHeight*.8),1);sg+=(p-sg)*e(8);const h=sg*sg*(3-2*sg);G.rotation.set(rx,ry,0);PL.intensity+=((hv?1.2:0)-PL.intensity)*e(6);
 sh.forEach(s=>{const l=h*Math.max(Wd,H)*.9;s.m.position.set(s.dir.x*l,s.dir.y*l,(lite?0:Math.sin(t/1250+s.ph)*.03)+s.dir.z*l*.6);s.m.rotation.set(s.sp.x*h,s.sp.y*h,s.sp.z*h)});r.render(sc,cam)})(0)})();
 
-/* hanging photo: pendulum physics */
+</script><script>/* hanging photo: pendulum physics */
 (()=>{const rig=$("#hr"),sw=$("#hsw"),sd=$("#hsd"),red=matchMedia("(prefers-reduced-motion:reduce)").matches,fine=matchMedia("(hover:hover) and (pointer:fine)").matches;let s=0,v=0,l=0,u=0,dr=0,pid=-1,px=0,pt=performance.now(),vis=1;const cl=(e,t)=>Math.max(-t,Math.min(t,e));
 addEventListener("pointermove",e=>{const t=performance.now(),n=Math.max((t-pt)/1e3,.008),vx=(e.clientX-px)/n;px=e.clientX;pt=t;
 if(dr&&e.pointerId===pid){const r=rig.getBoundingClientRect();u=cl(Math.atan2(-(e.clientX-(r.left+r.width/2)),Math.max(e.clientY-(r.top+8),60)),.38);return}
@@ -443,17 +459,6 @@ sw.onpointerdown=e=>{dr=1;pid=e.pointerId;sw.setPointerCapture?.(e.pointerId);sw
 const up=e=>{if(e.pointerId===pid){dr=0;pid=-1;u=0;sw.style.cursor=""}};addEventListener("pointerup",up);addEventListener("pointercancel",up);
 new IntersectionObserver(([e])=>vis=e.isIntersecting,{rootMargin:"200px"}).observe(rig);
 let ct=performance.now();(function f(n){requestAnimationFrame(f);const t=Math.min((n-ct)/1e3,.05);ct=n;if(!vis&&!dr)return;v+=-(dr?70:26)*(s-(dr?u:0))*t;v*=Math.exp(-3.2*t);s+=v*t;if(Math.abs(s)>.38){s=Math.sign(s)*.38;v*=-.3}l+=(v*.6-l)*(1-Math.exp(-6*t));const o=s*180/Math.PI;sw.style.transform=`rotateZ(${o}deg) rotateY(${cl(l,.4)*30}deg)`;sd.style.transform=`translateX(${-o*2.2}px) rotateZ(${o*.8}deg)`})(ct)})();
-
-/* projects: sticky 420vh, cards fly in along a rail then settle into a grid */
-(()=>{const sec=$("#projects"),gd=$("#gd"),cards=$$(".cl"),N=cards.length,RAIL=[[0,3,-60],[-10,2,-34],[-12,.5,-14],[-7,-.4,-1],[0,-.8,3.2],[7,-.4,-1],[12,.6,-12],[9,1.6,-26],[2,2.2,-34]],SP=.13,RS=1.7,FS=.35,TOT=RS+FS+(N-1)*SP+.12,cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ux=e=>e<.5?4*e*e*e:1-(-2*e+2)**3/2;
-const cr=t=>{const n=RAIL.length-1,f=t*n,i=Math.min(Math.floor(f),n-1),u=f-i,a=RAIL[Math.max(i-1,0)],b=RAIL[i],c=RAIL[i+1],d=RAIL[Math.min(i+2,n)];return[0,1,2].map(k=>.5*(2*b[k]+(-a[k]+c[k])*u+(2*a[k]-5*b[k]+4*c[k]-d[k])*u*u+(-a[k]+3*b[k]-3*c[k]+d[k])*u*u*u))};
-let on=0,U=1,G=[];const cols=Math.ceil(N/2);
-const lay=()=>{const vw=innerWidth,vh=innerHeight;U=vh/(2*9*Math.tan(21*Math.PI/180));gd.style.setProperty("--pp",9*U+"px");const g=10,top=250,ah=vh-top-30,cw=Math.min((vw*.92-g*(cols-1))/cols,(ah-g)/2*.5625),ch=cw*16/9,x0=-(cols*cw+(cols-1)*g)/2+cw/2,y0=top+(ah-(2*ch+g))/2+ch/2-vh/2;G=cards.map((_,i)=>[x0+(i%cols)*(cw+g),y0+Math.floor(i/cols)*(ch+g)]);cards.forEach(c=>{c.style.setProperty("--cw",cw+"px");c.style.setProperty("--ch",ch+"px")})};
-const upd=()=>{if(!on)return;const r=sec.getBoundingClientRect(),p=cl(-r.top/(r.height-innerHeight));cards.forEach((c,i)=>{const s=Math.max(0,p*TOT-i*SP),rail=cl(s/RS),fly=cl((s-RS)/FS),op=s<=0?0:Math.min(1,s/.12);if(!op){c.style.visibility="hidden";return}const q=cr(rail);let x=q[0]*U,y=-q[1]*U,z=q[2]*U,sc=2.1,ry=cl(-q[0]*2.5,-35,35);if(fly>0){const f=ux(fly);x+=(G[i][0]-x)*f;y+=(G[i][1]-y)*f;z*=1-f;sc+=(1-sc)*f;ry*=1-f}c.style.visibility="";c.style.opacity=op;c.style.transform=`translate3d(${x}px,${y}px,${z}px) rotateY(${ry}deg) scale(${sc})`})};
-const mode=()=>{const w=innerWidth>=860&&!matchMedia("(prefers-reduced-motion:reduce)").matches;if(w&&!on){on=1;sec.classList.add("pin");cards.forEach(c=>c.classList.remove("rv"))}if(!w&&on){on=0;sec.classList.remove("pin");cards.forEach(c=>{c.removeAttribute("style");c.classList.add("rv","on")})}if(on)lay();upd()};
-mode();addEventListener("resize",mode);addEventListener("scroll",upd,{passive:true});
-const tt=document.createElement("div");tt.className="glass tt";tt.innerHTML="<small></small><b></b><em></em>";document.body.appendChild(tt);
-cards.forEach((c,i)=>{c.addEventListener("pointerenter",()=>{if(!on)return;tt.children[0].textContent=clips[i][3]==="SHORT"?"Short":"Reel";tt.children[1].textContent=clips[i][1].replace(/&amp;/g,"&");tt.children[2].textContent=clips[i][2];tt.style.opacity=1});c.addEventListener("pointermove",e=>tt.style.transform=`translate(${Math.min(e.clientX+16,innerWidth-270)}px,${e.clientY+16}px)`);c.addEventListener("pointerleave",()=>tt.style.opacity=0)})})();
 
 /* venom buttons: dark glossy pill, tendrils reach for the cursor */
 $$("[data-venom]").forEach(b=>{const c=document.createElement("canvas"),x=c.getContext("2d"),R=Math.min(devicePixelRatio||1,2),P=70;c.style.cssText="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:-1";b.prepend(c);b.style.background="none";b.style.border="0";
@@ -468,5 +473,9 @@ function loop(t){hv+=(tg-hv)*.12;draw(t);if(hv>.01||tg)requestAnimationFrame(loo
 addEventListener("pointermove",e=>{const r=b.getBoundingClientRect();mx=e.clientX-r.left+P;my=e.clientY-r.top+P;const dx=Math.max(r.left-e.clientX,0,e.clientX-r.right),dy=Math.max(r.top-e.clientY,0,e.clientY-r.bottom);tg=Math.hypot(dx,dy)<110?1:0;if(!run&&(tg||hv>.01)){run=1;requestAnimationFrame(loop)}},{passive:true});draw(0)});
 addEventListener("scroll",()=>$(".nb").classList.toggle("sc",scrollY>50),{passive:true});
 </script>
-</body>
+<script src="profile.js"></script><script src="studio.js"></script></body>
 </html>
+
+
+
+
